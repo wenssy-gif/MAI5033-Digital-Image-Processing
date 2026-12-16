@@ -1,0 +1,17 @@
+test_actual_day_night_and_ambiguous_video_paths (test_a1.A1Tests.test_actual_day_night_and_ambiguous_video_paths) ... ok
+test_additive_saturates_instead_of_wrapping_uint8 (test_a1.A1Tests.test_additive_saturates_instead_of_wrapping_uint8) ... ok
+test_conflicting_samples_are_flagged (test_a1.A1Tests.test_conflicting_samples_are_flagged) ... ok
+test_existing_files_and_input_are_never_overwritten (test_a1.A1Tests.test_existing_files_and_input_are_never_overwritten) ... ok
+test_gamma_brightens_without_overflow_and_preserves_order (test_a1.A1Tests.test_gamma_brightens_without_overflow_and_preserves_order) ... ok
+test_histogram_statistics_match_independent_numpy_calculations (test_a1.A1Tests.test_histogram_statistics_match_independent_numpy_calculations) ... ok
+test_invalid_parameters_have_clear_errors (test_a1.A1Tests.test_invalid_parameters_have_clear_errors) ... ok
+test_none_is_exact_and_does_not_alias_the_input (test_a1.A1Tests.test_none_is_exact_and_does_not_alias_the_input) ... ok
+test_reproducible_noise_and_source_unchanged (test_a1.A1Tests.test_reproducible_noise_and_source_unchanged) ... ok
+test_temporal_aggregation_resists_one_dark_foreground_frame (test_a1.A1Tests.test_temporal_aggregation_resists_one_dark_foreground_frame) ... ok
+test_unchanged_reference_has_zero_quality_error (test_a1.A1Tests.test_unchanged_reference_has_zero_quality_error) ... Matplotlib is building the font cache; this may take a moment.
+ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 8.127s
+
+OK

@@ -1,0 +1,47 @@
+{
+    "detector": "YuNet",
+    "confidence_threshold": 0.45,
+    "temporal_interpolation": false,
+    "temporal_support_filtering": false,
+    "blur_method": "feathered_rectangle",
+    "padding": 0.2,
+    "feather": 0.2,
+    "gaussian_scale": 0.5,
+    "frames_processed": 1034,
+    "total_face_regions": 4072,
+    "resolution": [
+        1280,
+        720
+    ],
+    "fps": 30.0,
+    "duration_seconds": 34.4667,
+    "total_blur_seconds": 13.8669,
+    "mean_blur_ms_per_frame": 13.4109,
+    "blur_only_fps": 74.57,
+    "render_and_evidence_seconds": 18.2089,
+    "render_and_evidence_fps": 56.79,
+    "annotated_frames_checked": 30,
+    "annotated_faces_checked": 96,
+    "mean_annotated_face_core_coverage": 100.0,
+    "minimum_annotated_face_core_coverage": 100.0,
+    "fully_covered_annotated_faces": 96,
+    "incomplete_coverage_cases": [],
+    "frames_without_detections": 39,
+    "zero_detection_runs": [
+        {
+            "start": 995,
+            "end": 1033,
+            "length": 39
+        }
+    ],
+    "video_verification": {
+        "expected_frames": 1034,
+        "decoded_frames": 1034,
+        "output_fps": 30.0,
+        "shape_errors": 0,
+        "passed": true
+    },
+    "human_privacy_review_required": true,
+    "output": "outputs/task_a/a2/optimised/street_a2_optimised.mp4",
+    "limitations": "Coverage measures intended full-alpha mask geometry against annotated faces. It does not prove identity protection. Annotations are AI-assisted and require human verification. Rendering uses cached detections and excludes detector inference. Full-video visual privacy review is required."
+}

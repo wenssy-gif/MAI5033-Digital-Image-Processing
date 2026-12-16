@@ -1,0 +1,546 @@
+[
+  {
+    "path": "classification_blocks.csv",
+    "kind": "csv",
+    "rows": 50,
+    "verified": true
+  },
+  {
+    "path": "classification_frames.csv",
+    "kind": "csv",
+    "rows": 180,
+    "verified": true
+  },
+  {
+    "path": "classification_threshold_sensitivity.csv",
+    "kind": "csv",
+    "rows": 432,
+    "verified": true
+  },
+  {
+    "path": "dense_temporal_frames.csv",
+    "kind": "csv",
+    "rows": 1440,
+    "verified": true
+  },
+  {
+    "path": "dense_temporal_summary.csv",
+    "kind": "csv",
+    "rows": 12,
+    "verified": true
+  },
+  {
+    "path": "enhancement_frame_metrics.csv",
+    "kind": "csv",
+    "rows": 1860,
+    "verified": true
+  },
+  {
+    "path": "enhancement_selection_calibration.csv",
+    "kind": "csv",
+    "rows": 9,
+    "verified": true
+  },
+  {
+    "path": "enhancement_summary.csv",
+    "kind": "csv",
+    "rows": 110,
+    "verified": true
+  },
+  {
+    "path": "figures/enhancement_comparison_calibration.png",
+    "kind": "png",
+    "shape": [
+      1581,
+      2448,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/enhancement_comparison_evaluation.png",
+    "kind": "png",
+    "shape": [
+      1581,
+      2448,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/enhancement_parameter_sensitivity.png",
+    "kind": "png",
+    "shape": [
+      714,
+      2380,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/failure_semantic_ambiguity.png",
+    "kind": "png",
+    "shape": [
+      527,
+      1632,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/failure_severe_low_light.png",
+    "kind": "png",
+    "shape": [
+      527,
+      2448,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/histograms_calibration.png",
+    "kind": "png",
+    "shape": [
+      714,
+      2040,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/histograms_evaluation.png",
+    "kind": "png",
+    "shape": [
+      714,
+      2040,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/method_comparison.png",
+    "kind": "png",
+    "shape": [
+      816,
+      2550,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/processing_times.png",
+    "kind": "png",
+    "shape": [
+      816,
+      2040,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/temporal_classification.png",
+    "kind": "png",
+    "shape": [
+      1190,
+      1870,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/temporal_enhancement.png",
+    "kind": "png",
+    "shape": [
+      1190,
+      1870,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "figures/threshold_sensitivity.png",
+    "kind": "png",
+    "shape": [
+      714,
+      2040,
+      4
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/failure_cases/dark_content_ambiguous_semantics.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/failure_cases/dark_scene_bright_glare.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/failure_cases/stress_input.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/failure_cases/stress_selected.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/original_day/frame_000000.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/original_day/frame_000180.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/original_day/frame_000300.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/original_day/frame_000510.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/original_day/frame_000690.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/original_day/frame_000930.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain025/frame_000000.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain025/frame_000180.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain025/frame_000300.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain025/frame_000510.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain025/frame_000690.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain025/frame_000930.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain035_noise3/frame_000000.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain035_noise3/frame_000180.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain035_noise3/frame_000300.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain035_noise3/frame_000510.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain035_noise3/frame_000690.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain035_noise3/frame_000930.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain045/frame_000000.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain045/frame_000180.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain045/frame_000300.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain045/frame_000510.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain045/frame_000690.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/gain045/frame_000930.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/power220/frame_000000.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/power220/frame_000180.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/power220/frame_000300.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/power220/frame_000510.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/power220/frame_000690.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/power220/frame_000930.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/stress_gain010_noise6/frame_000300.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/stress_gain010_noise6/frame_000690.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "frames/synthetic/stress_gain010_noise6/frame_000930.png",
+    "kind": "png",
+    "shape": [
+      720,
+      1280,
+      3
+    ],
+    "verified": true
+  },
+  {
+    "path": "processing_times.csv",
+    "kind": "csv",
+    "rows": 10,
+    "verified": true
+  }
+]

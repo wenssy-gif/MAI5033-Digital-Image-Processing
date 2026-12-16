@@ -1,0 +1,7 @@
+split,method,sample_frames,true_positives,false_positives,false_negatives,precision,recall,f1_score,f2_score,frames_with_missed_detections
+calibration,baseline,6,25,1,0,0.9615,1.0,0.9804,0.9921,0
+calibration,alternative,6,25,6,0,0.8065,1.0,0.8929,0.9542,0
+calibration,improved,6,25,7,0,0.7812,1.0,0.8772,0.947,0
+evaluation,baseline,8,17,4,1,0.8095,0.9444,0.8718,0.914,1
+evaluation,alternative,8,18,6,0,0.75,1.0,0.8571,0.9375,0
+evaluation,improved,8,18,8,0,0.6923,1.0,0.8182,0.9184,0

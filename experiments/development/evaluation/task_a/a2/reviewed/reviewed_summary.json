@@ -1,0 +1,96 @@
+{
+    "confidence_threshold": 0.45,
+    "blur_method": "feathered_rectangle",
+    "gaussian_scale": 0.5,
+    "frames_processed": 1034,
+    "automatic_face_regions": 4072,
+    "human_assisted_regions": 8,
+    "corrected_frames": [
+        929,
+        930,
+        931,
+        932,
+        995,
+        996,
+        997,
+        998
+    ],
+    "manual_correction_boxes": {
+        "929": [
+            [
+                1255,
+                180,
+                1455,
+                500
+            ]
+        ],
+        "930": [
+            [
+                1240,
+                180,
+                1440,
+                500
+            ]
+        ],
+        "931": [
+            [
+                1225,
+                180,
+                1425,
+                500
+            ]
+        ],
+        "932": [
+            [
+                1205,
+                180,
+                1405,
+                500
+            ]
+        ],
+        "995": [
+            [
+                -110,
+                170,
+                100,
+                520
+            ]
+        ],
+        "996": [
+            [
+                -135,
+                170,
+                75,
+                520
+            ]
+        ],
+        "997": [
+            [
+                -160,
+                170,
+                50,
+                520
+            ]
+        ],
+        "998": [
+            [
+                -185,
+                170,
+                25,
+                520
+            ]
+        ]
+    },
+    "render_seconds": 16.9188,
+    "render_fps": 61.12,
+    "video_verification": {
+        "expected_frames": 1034,
+        "decoded_frames": 1034,
+        "output_fps": 30.0,
+        "shape_errors": 0,
+        "passed": true
+    },
+    "output": "outputs/task_a/a2/reviewed/street_a2_reviewed.mp4",
+    "human_privacy_review_required": true,
+    "limitations": "Boundary corrections are video-specific human-assisted safeguards. They must not be counted as automatic detections or used to inflate detector evaluation metrics."
+}

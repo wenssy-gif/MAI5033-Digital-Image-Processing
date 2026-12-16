@@ -1,0 +1,4 @@
+# A2 ground truth
+AI-assisted visual annotations require human verification before submission. All 14 original samples were inspected independently of detector predictions. Green boxes follow the visible face from forehead to chin, clipped at image edges and occlusions. Numbers follow the JSON order starting at 1. Coordinates are [x1, y1, x2, y2] in original pixels.
+
+Review especially the partial faces in frames 240, 300, 360, 450, 510 and 690, and the cropped face in 780. Posters, rear views and indistinct background faces were excluded. Frame 1020 has no eligible face. Previous versions remain in the coarse_annotations and invalid_annotations archives. The evaluator's generic manual annotation description refers here to AI-assisted labels. Detection matching does not establish blur effectiveness.

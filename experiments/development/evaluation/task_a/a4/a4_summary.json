@@ -1,0 +1,45 @@
+{
+    "frames_processed": 1034,
+    "resolution": [
+        1280,
+        720
+    ],
+    "fps": 30.0,
+    "duration_seconds": 34.4667,
+    "watermark1": {
+        "position": [
+            1110,
+            20
+        ],
+        "size": [
+            150,
+            77
+        ],
+        "anchor": "top_right"
+    },
+    "watermark2": {
+        "position": [
+            1220,
+            689
+        ],
+        "size": [
+            40,
+            11
+        ],
+        "anchor": "bottom_right"
+    },
+    "opacity": 1.0,
+    "transparent_padding_removed": true,
+    "premultiplied_alpha": true,
+    "transparency_checks": 5,
+    "pixels_outside_alpha_support_unchanged": true,
+    "processing_seconds": 3.6013,
+    "video_verification": {
+        "expected_frames": 1034,
+        "decoded_frames": 1034,
+        "output_fps": 30.0,
+        "shape_errors": 0,
+        "passed": true
+    },
+    "output": "outputs/task_a/a4/street_a4.mp4"
+}

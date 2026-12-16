@@ -1,0 +1,30 @@
+{
+  "source": "development-workspace/Task_A:/street.mp4",
+  "output": "development-workspace/outputs/task_a/a1/street_a1.mp4",
+  "decision": {
+    "label": "day",
+    "ambiguous": false,
+    "score": 1.613799672067901,
+    "sample_count": 36,
+    "agreement": 0.9444444444444444,
+    "reason": "Robust median of sampled cue scores; agreement is not a calibrated probability"
+  },
+  "action": "byte_identical_passthrough",
+  "analysis_seconds": 0.7670519160019467,
+  "processing_seconds": 0.0019184999982826412,
+  "end_to_end_seconds": 1.3201697500044247,
+  "processing_fps": 538962.7317829515,
+  "verification": {
+    "fps": 30.0,
+    "frames": 1034,
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 34.46666666666667,
+    "backend": "FFMPEG",
+    "decoded_frames": 1034,
+    "verified": true
+  },
+  "source_sha256": "09fbf97a3b7cd131f09befb39c70b019eae5990c125e11240b25569518f018b6",
+  "output_sha256": "09fbf97a3b7cd131f09befb39c70b019eae5990c125e11240b25569518f018b6",
+  "limitation": "Brightness-based day/night proxy; no validation on genuine nighttime footage"
+}

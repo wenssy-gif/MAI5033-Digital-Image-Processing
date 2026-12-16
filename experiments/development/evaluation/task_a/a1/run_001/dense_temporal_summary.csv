@@ -1,0 +1,13 @@
+method,n,frame_mean_std,mean_absolute_adjacent_delta,max_absolute_adjacent_delta,reference_relative_delta_std,note
+additive_20,120,2.977670971653721,0.18803793001575614,0.751550564236112,0.4280722803152416,Motion and noise affect these proxies; not a perceptual flicker score
+additive_40,120,2.977670971653721,0.18803793001575633,0.751550564236112,0.4280722803152419,Motion and noise affect these proxies; not a perceptual flicker score
+additive_60,120,2.977670971653721,0.18803793001575633,0.751550564236112,0.4280722803152419,Motion and noise affect these proxies; not a perceptual flicker score
+clahe_1,120,3.4837995600365455,0.237374733747666,1.0606152343750068,0.3992999696133332,Motion and noise affect these proxies; not a perceptual flicker score
+clahe_2,120,4.069855527198326,0.2864056755514705,1.5020182291666657,0.40031807560676413,Motion and noise affect these proxies; not a perceptual flicker score
+clahe_3,120,4.754910426478898,0.3347366016719184,1.6238292100694451,0.41625553862510084,Motion and noise affect these proxies; not a perceptual flicker score
+gamma_0.6,120,5.879844116018001,0.3193681886817233,1.3566460503472229,0.287565408772106,Motion and noise affect these proxies; not a perceptual flicker score
+gamma_0.75,120,4.609699529405592,0.264763947245565,1.1099273003472234,0.34164057639047596,Motion and noise affect these proxies; not a perceptual flicker score
+gamma_0.9,120,3.552363444795261,0.2159002976190476,0.882505425347226,0.3956635011530007,Motion and noise affect these proxies; not a perceptual flicker score
+none,120,2.977597428661239,0.18804141317985554,0.7516145833333319,0.42806733675919556,Motion and noise affect these proxies; not a perceptual flicker score
+original,120,8.736708074302083,0.5459191814746729,2.1574359809027754,0.0,Motion and noise affect these proxies; not a perceptual flicker score
+synthetic,120,2.977597428661239,0.18804141317985554,0.7516145833333319,0.42806733675919556,Motion and noise affect these proxies; not a perceptual flicker score

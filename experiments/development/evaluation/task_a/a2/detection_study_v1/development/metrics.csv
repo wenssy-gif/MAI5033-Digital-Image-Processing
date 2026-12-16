@@ -1,0 +1,7 @@
+method,split,sample_frames,true_positives,false_positives,false_negatives,precision,recall,f1_score,f2_score,frames_with_misses
+threshold_0.45,development,8,34,7,0,0.8293,1.0,0.9067,0.9605,0
+threshold_0.50,development,8,34,7,0,0.8293,1.0,0.9067,0.9605,0
+threshold_0.55,development,8,34,6,0,0.85,1.0,0.9189,0.9659,0
+threshold_0.60,development,8,34,5,0,0.8718,1.0,0.9315,0.9714,0
+threshold_0.65,development,8,34,3,0,0.9189,1.0,0.9577,0.9827,0
+temporal_support_0.45,development,8,34,7,0,0.8293,1.0,0.9067,0.9605,0

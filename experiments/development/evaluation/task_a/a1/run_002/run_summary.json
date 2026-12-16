@@ -1,0 +1,117 @@
+{
+  "run": "development-workspace/evaluation/task_a/a1/run_002",
+  "created_utc": "2026-12-07T08:58:57.457748+00:00",
+  "source_sha256": "09fbf97a3b7cd131f09befb39c70b019eae5990c125e11240b25569518f018b6",
+  "protocol_sha256": "421be484d175300c9a4d97de837676ecc4c6eb8182d0a33edd1a531f7608b0ea",
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:30:20) [Clang 20.1.8 ]",
+  "executable": "/opt/anaconda3/bin/python",
+  "opencv": "5.0.0",
+  "numpy": "2.5.3",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "opencv_threads": 10,
+  "thread_settings": {
+    "requested": 1,
+    "reported": 10,
+    "request_honoured": false
+  },
+  "optimisation": [
+    {
+      "operation": "gamma_numpy_per_pixel",
+      "n": 20,
+      "median_ms": 7.9621875047450885,
+      "p10_ms": 7.488537800963968,
+      "p90_ms": 8.481449399550911,
+      "equivalence_verified": true
+    },
+    {
+      "operation": "gamma_cached_lut",
+      "n": 20,
+      "median_ms": 1.7806660034693778,
+      "p10_ms": 1.6374335915315896,
+      "p90_ms": 1.9583333007176407,
+      "equivalence_verified": true
+    },
+    {
+      "operation": "statistics_separate_numpy",
+      "n": 20,
+      "median_ms": 4.9218540007132106,
+      "p10_ms": 4.631582704314496,
+      "p90_ms": 5.141158404876478,
+      "equivalence_verified": true
+    },
+    {
+      "operation": "statistics_shared_histogram",
+      "n": 20,
+      "median_ms": 1.5891250004642643,
+      "p10_ms": 1.459871394035872,
+      "p90_ms": 1.7281628082855605,
+      "equivalence_verified": true
+    }
+  ],
+  "sample_count": 36,
+  "split_counts": {
+    "calibration": 12,
+    "evaluation": 21,
+    "guard": 3
+  },
+  "selected_method": "gamma_0.6",
+  "selected_config": {
+    "detector": {
+      "threshold": 70,
+      "ambiguity_margin": 0.08,
+      "minimum_agreement": 0.7,
+      "dark_percentage_boundary": 55,
+      "median_ratio": 0.9,
+      "p90_ratio": 1.8,
+      "analysis_width": 640,
+      "sample_interval_seconds": 1.0
+    },
+    "baseline_threshold": 75,
+    "enhancement": {
+      "method": "gamma",
+      "parameter": 0.6,
+      "tile_grid": [
+        8,
+        8
+      ]
+    },
+    "selection_source": "calibration temporal blocks only; synthetic exposure recovery objective",
+    "limitations": "No real night validation; ambiguous clips pass through unchanged and require review"
+  },
+  "genuine_decision": {
+    "label": "day",
+    "ambiguous": false,
+    "score": 1.613799672067901,
+    "sample_count": 36,
+    "agreement": 0.9444444444444444,
+    "reason": "Robust median of sampled cue scores; agreement is not a calibrated probability"
+  },
+  "genuine_passthrough_byte_identical": true,
+  "synthetic_video_decision": {
+    "label": "night",
+    "ambiguous": false,
+    "score": 0.4880952380952381,
+    "sample_count": 5,
+    "agreement": 1.0,
+    "reason": "Robust median of sampled cue scores; agreement is not a calibrated probability"
+  },
+  "synthetic_video_action": "fixed_luminance_enhancement_video_only",
+  "dense_video_verification": {
+    "fps": 30.0,
+    "frames": 120,
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 4.0,
+    "backend": "FFMPEG",
+    "decoded_frames": 120,
+    "verified": true
+  },
+  "original_files_unchanged": 22,
+  "experiment_seconds": 60.024385167009314,
+  "artifact_count": 61,
+  "source_files": {
+    "a1.py": "5b5720aaa21e251110c0ad1210471ec578bcccf6b719ebd97ce6062812376701",
+    "a1_experiments.py": "8c94f9d94f96886b4b1a9bc7ea18c8d99d0a2f0b5ee8f1442473160958e0febf"
+  }
+}
