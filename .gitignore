@@ -1,0 +1,37 @@
+# Locally controlled assessment and review material
+/.local-review/
+/Task_A/*
+!/Task_A/README.md
+/Task_B/*
+!/Task_B/README.md
+
+# Fresh pipeline outputs. Keep the Task B runtime annotation in Git.
+/outputs/
+/evaluation/pipeline_summary.json
+/evaluation/task_a/
+/evaluation/task_b/extraction/*
+!/evaluation/task_b/extraction/ground_truth.json
+
+# Video, submissions and local tooling
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.zip
+*.docx
+.DS_Store
+__MACOSX/
+._*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+*.swp
+*.tmp
