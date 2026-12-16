@@ -1,0 +1,80 @@
+{
+    "start_frame": 999,
+    "end_frame_exclusive": 1034,
+    "comparison_region_xyxy": [
+        300,
+        170,
+        1080,
+        665
+    ],
+    "results": [
+        {
+            "video": "A1_original",
+            "frames_compared": 35,
+            "identical_background_regions": 35,
+            "mae": 0.0,
+            "psnr_db": "Infinity",
+            "red_change": 0.0,
+            "green_change": 0.0,
+            "blue_change": 0.0,
+            "file_size_mb": 12.32
+        },
+        {
+            "video": "A2_lossless",
+            "frames_compared": 35,
+            "identical_background_regions": 35,
+            "mae": 0.0,
+            "psnr_db": "Infinity",
+            "red_change": 0.0,
+            "green_change": 0.0,
+            "blue_change": 0.0,
+            "file_size_mb": 642.56
+        },
+        {
+            "video": "A3_lossless",
+            "frames_compared": 35,
+            "identical_background_regions": 35,
+            "mae": 0.0,
+            "psnr_db": "Infinity",
+            "red_change": 0.0,
+            "green_change": 0.0,
+            "blue_change": 0.0,
+            "file_size_mb": 650.07
+        },
+        {
+            "video": "A4_lossless",
+            "frames_compared": 35,
+            "identical_background_regions": 35,
+            "mae": 0.0,
+            "psnr_db": "Infinity",
+            "red_change": 0.0,
+            "green_change": 0.0,
+            "blue_change": 0.0,
+            "file_size_mb": 657.44
+        },
+        {
+            "video": "A5_improved",
+            "frames_compared": 35,
+            "identical_background_regions": 0,
+            "mae": 2.6035,
+            "psnr_db": 38.2139,
+            "red_change": -3.1908,
+            "green_change": -1.1736,
+            "blue_change": -3.0837,
+            "file_size_mb": 11.24
+        },
+        {
+            "video": "A5_previous",
+            "frames_compared": 35,
+            "identical_background_regions": 0,
+            "mae": 10.5937,
+            "psnr_db": 26.8373,
+            "red_change": -13.8728,
+            "green_change": -4.9459,
+            "blue_change": -12.9517,
+            "file_size_mb": 33.86
+        }
+    ],
+    "final_mae_reduction_percent": 75.42,
+    "limitation": "Selected background regions only; not a full-frame or full-video quality assessment."
+}

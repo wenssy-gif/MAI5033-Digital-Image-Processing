@@ -1,0 +1,63 @@
+{
+    "source": "outputs/task_a/a1/street_a1.mp4",
+    "start_frame": 944,
+    "sample_frames": 90,
+    "results": [
+        {
+            "codec": "mp4v",
+            "status": "passed",
+            "backend": "FFMPEG",
+            "frames": 90,
+            "identical_frames": 0,
+            "mae": 2.8224,
+            "psnr_db": 37.271,
+            "blue_change": -3.219,
+            "green_change": -1.1898,
+            "red_change": -3.3567,
+            "encoding_seconds": 0.1642,
+            "file_size_mb": 1.3479
+        },
+        {
+            "codec": "avc1",
+            "status": "passed",
+            "backend": "FFMPEG",
+            "frames": 90,
+            "identical_frames": 0,
+            "mae": 2.7127,
+            "psnr_db": 37.5506,
+            "blue_change": -3.0148,
+            "green_change": -1.1631,
+            "red_change": -3.1609,
+            "encoding_seconds": 0.341,
+            "file_size_mb": 0.529
+        },
+        {
+            "codec": "MJPG",
+            "status": "passed",
+            "backend": "FFMPEG",
+            "frames": 90,
+            "identical_frames": 0,
+            "mae": 1.2919,
+            "psnr_db": 43.2244,
+            "blue_change": 0.3087,
+            "green_change": 0.6144,
+            "red_change": -0.0517,
+            "encoding_seconds": 0.2913,
+            "file_size_mb": 5.3522
+        },
+        {
+            "codec": "FFV1",
+            "status": "passed",
+            "backend": "FFMPEG",
+            "frames": 90,
+            "identical_frames": 90,
+            "mae": 0.0,
+            "psnr_db": "Infinity",
+            "blue_change": 0.0,
+            "green_change": 0.0,
+            "red_change": 0.0,
+            "encoding_seconds": 2.1046,
+            "file_size_mb": 48.6116
+        }
+    ]
+}

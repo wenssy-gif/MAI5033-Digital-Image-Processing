@@ -1,0 +1,86 @@
+{
+    "iou_threshold": 0.5,
+    "reference_method": "threshold_0.45",
+    "selection_rule": "Maintain reference recall, then maximise F2 and precision.",
+    "selected_method": "threshold_0.65",
+    "development_results": [
+        {
+            "method": "threshold_0.45",
+            "split": "development",
+            "sample_frames": 8,
+            "true_positives": 34,
+            "false_positives": 7,
+            "false_negatives": 0,
+            "precision": 0.8293,
+            "recall": 1.0,
+            "f1_score": 0.9067,
+            "f2_score": 0.9605,
+            "frames_with_misses": 0
+        },
+        {
+            "method": "threshold_0.50",
+            "split": "development",
+            "sample_frames": 8,
+            "true_positives": 34,
+            "false_positives": 7,
+            "false_negatives": 0,
+            "precision": 0.8293,
+            "recall": 1.0,
+            "f1_score": 0.9067,
+            "f2_score": 0.9605,
+            "frames_with_misses": 0
+        },
+        {
+            "method": "threshold_0.55",
+            "split": "development",
+            "sample_frames": 8,
+            "true_positives": 34,
+            "false_positives": 6,
+            "false_negatives": 0,
+            "precision": 0.85,
+            "recall": 1.0,
+            "f1_score": 0.9189,
+            "f2_score": 0.9659,
+            "frames_with_misses": 0
+        },
+        {
+            "method": "threshold_0.60",
+            "split": "development",
+            "sample_frames": 8,
+            "true_positives": 34,
+            "false_positives": 5,
+            "false_negatives": 0,
+            "precision": 0.8718,
+            "recall": 1.0,
+            "f1_score": 0.9315,
+            "f2_score": 0.9714,
+            "frames_with_misses": 0
+        },
+        {
+            "method": "threshold_0.65",
+            "split": "development",
+            "sample_frames": 8,
+            "true_positives": 34,
+            "false_positives": 3,
+            "false_negatives": 0,
+            "precision": 0.9189,
+            "recall": 1.0,
+            "f1_score": 0.9577,
+            "f2_score": 0.9827,
+            "frames_with_misses": 0
+        },
+        {
+            "method": "temporal_support_0.45",
+            "split": "development",
+            "sample_frames": 8,
+            "true_positives": 34,
+            "false_positives": 7,
+            "false_negatives": 0,
+            "precision": 0.8293,
+            "recall": 1.0,
+            "f1_score": 0.9067,
+            "f2_score": 0.9605,
+            "frames_with_misses": 0
+        }
+    ]
+}

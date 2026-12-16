@@ -1,0 +1,112 @@
+{
+    "selected_method": "threshold_0.65",
+    "reference": {
+        "method": "threshold_0.45",
+        "split": "audit",
+        "sample_frames": 8,
+        "true_positives": 19,
+        "false_positives": 8,
+        "false_negatives": 0,
+        "precision": 0.7037,
+        "recall": 1.0,
+        "f1_score": 0.8261,
+        "f2_score": 0.9223,
+        "frames_with_misses": 0
+    },
+    "selected_method_results": {
+        "method": "threshold_0.65",
+        "split": "audit",
+        "sample_frames": 8,
+        "true_positives": 18,
+        "false_positives": 5,
+        "false_negatives": 1,
+        "precision": 0.7826,
+        "recall": 0.9474,
+        "f1_score": 0.8571,
+        "f2_score": 0.9091,
+        "frames_with_misses": 1
+    },
+    "recall_maintained": false,
+    "precision_improvement": 0.0789,
+    "all_results": [
+        {
+            "method": "threshold_0.45",
+            "split": "audit",
+            "sample_frames": 8,
+            "true_positives": 19,
+            "false_positives": 8,
+            "false_negatives": 0,
+            "precision": 0.7037,
+            "recall": 1.0,
+            "f1_score": 0.8261,
+            "f2_score": 0.9223,
+            "frames_with_misses": 0
+        },
+        {
+            "method": "threshold_0.50",
+            "split": "audit",
+            "sample_frames": 8,
+            "true_positives": 19,
+            "false_positives": 7,
+            "false_negatives": 0,
+            "precision": 0.7308,
+            "recall": 1.0,
+            "f1_score": 0.8444,
+            "f2_score": 0.9314,
+            "frames_with_misses": 0
+        },
+        {
+            "method": "threshold_0.55",
+            "split": "audit",
+            "sample_frames": 8,
+            "true_positives": 18,
+            "false_positives": 6,
+            "false_negatives": 1,
+            "precision": 0.75,
+            "recall": 0.9474,
+            "f1_score": 0.8372,
+            "f2_score": 0.9,
+            "frames_with_misses": 1
+        },
+        {
+            "method": "threshold_0.60",
+            "split": "audit",
+            "sample_frames": 8,
+            "true_positives": 18,
+            "false_positives": 6,
+            "false_negatives": 1,
+            "precision": 0.75,
+            "recall": 0.9474,
+            "f1_score": 0.8372,
+            "f2_score": 0.9,
+            "frames_with_misses": 1
+        },
+        {
+            "method": "threshold_0.65",
+            "split": "audit",
+            "sample_frames": 8,
+            "true_positives": 18,
+            "false_positives": 5,
+            "false_negatives": 1,
+            "precision": 0.7826,
+            "recall": 0.9474,
+            "f1_score": 0.8571,
+            "f2_score": 0.9091,
+            "frames_with_misses": 1
+        },
+        {
+            "method": "temporal_support_0.45",
+            "split": "audit",
+            "sample_frames": 8,
+            "true_positives": 19,
+            "false_positives": 6,
+            "false_negatives": 0,
+            "precision": 0.76,
+            "recall": 1.0,
+            "f1_score": 0.8636,
+            "f2_score": 0.9406,
+            "frames_with_misses": 0
+        }
+    ],
+    "limitations": "Additional samples from one existing video. Not external validation. Detection metrics do not guarantee complete privacy protection."
+}

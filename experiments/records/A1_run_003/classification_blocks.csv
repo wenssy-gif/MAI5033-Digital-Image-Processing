@@ -1,0 +1,76 @@
+block,case,method,label,ambiguous,score,sample_count,agreement,reason
+calibration_0_8,genuine_day,baseline,day,False,1.6432294560185186,1,,Baseline: first available frame mean threshold
+calibration_0_8,genuine_day,improved,day,False,1.7079827250055115,8,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_0_8,genuine_day,mean_temporal_ablation,day,False,1.5833745949074074,8,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_0_8,gain045,baseline,night,False,0.7404538194444444,1,,Baseline: first available frame mean threshold
+calibration_0_8,gain045,improved,night,False,0.8187118055555556,8,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_0_8,gain045,mean_temporal_ablation,night,False,0.7134472222222222,8,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_0_8,gain025,baseline,night,False,0.41174189814814816,1,,Baseline: first available frame mean threshold
+calibration_0_8,gain025,improved,night,False,0.4189497457837301,8,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_0_8,gain025,mean_temporal_ablation,night,False,0.3968543402777777,8,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_0_8,gain035_noise3,baseline,night,False,0.5766361689814815,1,,Baseline: first available frame mean threshold
+calibration_0_8,gain035_noise3,improved,night,False,0.6351005394345237,8,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_0_8,gain035_noise3,mean_temporal_ablation,night,False,0.5558913773148147,8,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_0_8,power220,baseline,night,False,0.9738027199074075,1,,Baseline: first available frame mean threshold
+calibration_0_8,power220,improved,ambiguous,True,1.0599030378499779,8,0.375,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_0_8,power220,mean_temporal_ablation,night,False,0.9323925636574074,8,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_16_20,genuine_day,baseline,day,False,1.121270023148148,1,,Baseline: first available frame mean threshold
+calibration_16_20,genuine_day,improved,day,False,1.2367793244323193,4,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_16_20,genuine_day,mean_temporal_ablation,day,False,1.1131166666666668,4,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_16_20,gain045,baseline,night,False,0.5053335648148148,1,,Baseline: first available frame mean threshold
+calibration_16_20,gain045,improved,night,False,0.604030505952381,4,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_16_20,gain045,mean_temporal_ablation,night,False,0.5015976851851852,4,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_16_20,gain025,baseline,night,False,0.28083888888888886,1,,Baseline: first available frame mean threshold
+calibration_16_20,gain025,improved,night,False,0.2684721137152778,4,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_16_20,gain025,mean_temporal_ablation,night,False,0.27873515625,4,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_16_20,gain035_noise3,baseline,night,False,0.3957290509259259,1,,Baseline: first available frame mean threshold
+calibration_16_20,gain035_noise3,improved,night,False,0.46239094190917107,4,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_16_20,gain035_noise3,mean_temporal_ablation,night,False,0.3921779224537037,4,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+calibration_16_20,power220,baseline,night,False,0.5693903935185186,1,,Baseline: first available frame mean threshold
+calibration_16_20,power220,improved,night,False,0.6419132530037478,4,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+calibration_16_20,power220,mean_temporal_ablation,night,False,0.5700393518518518,4,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_9_15,genuine_day,baseline,day,False,1.5655032407407408,1,,Baseline: first available frame mean threshold
+evaluation_9_15,genuine_day,improved,day,False,1.620532958553792,6,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_9_15,genuine_day,mean_temporal_ablation,day,False,1.472134201388889,6,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_9_15,gain045,baseline,night,False,0.7053971064814815,1,,Baseline: first available frame mean threshold
+evaluation_9_15,gain045,improved,night,False,0.753968253968254,6,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_9_15,gain045,mean_temporal_ablation,night,False,0.6633234953703703,6,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_9_15,gain025,baseline,night,False,0.39244930555555557,1,,Baseline: first available frame mean threshold
+evaluation_9_15,gain025,improved,night,False,0.40008162822420634,6,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_9_15,gain025,mean_temporal_ablation,night,False,0.369041261574074,6,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_9_15,gain035_noise3,baseline,night,False,0.5497066550925925,1,,Baseline: first available frame mean threshold
+evaluation_9_15,gain035_noise3,improved,night,False,0.5833333333333334,6,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_9_15,gain035_noise3,mean_temporal_ablation,night,False,0.5173619502314815,6,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_9_15,power220,baseline,night,False,0.9273787037037037,1,,Baseline: first available frame mean threshold
+evaluation_9_15,power220,improved,ambiguous,True,0.9580738673941799,6,0.3333333333333333,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_9_15,power220,mean_temporal_ablation,night,False,0.8567861111111111,6,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_21_end,genuine_day,baseline,night,False,0.8032428819444445,1,,Baseline: first available frame mean threshold
+evaluation_21_end,genuine_day,improved,day,False,1.685090122767857,15,0.9333333333333333,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_21_end,genuine_day,mean_temporal_ablation,day,False,1.4862423032407408,15,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_21_end,gain045,baseline,night,False,0.36188888888888887,1,,Baseline: first available frame mean threshold
+evaluation_21_end,gain045,improved,night,False,0.755692150297619,15,0.8666666666666667,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_21_end,gain045,mean_temporal_ablation,night,False,0.6698846064814814,15,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_21_end,gain025,baseline,night,False,0.20073628472222224,1,,Baseline: first available frame mean threshold
+evaluation_21_end,gain025,improved,night,False,0.37827979290674607,15,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_21_end,gain025,mean_temporal_ablation,night,False,0.3727889467592593,15,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_21_end,gain035_noise3,baseline,night,False,0.2873320023148148,1,,Baseline: first available frame mean threshold
+evaluation_21_end,gain035_noise3,improved,night,False,0.5891431981646825,15,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_21_end,gain035_noise3,mean_temporal_ablation,night,False,0.5219561921296296,15,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+evaluation_21_end,power220,baseline,night,False,0.39073981481481485,1,,Baseline: first available frame mean threshold
+evaluation_21_end,power220,improved,ambiguous,True,0.8917260044642857,15,0.5333333333333333,Robust median of sampled cue scores; agreement is not a calibrated probability
+evaluation_21_end,power220,mean_temporal_ablation,night,False,0.7608515046296297,15,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+complete_clip,genuine_day,baseline,day,False,1.6432294560185186,1,,Baseline: first available frame mean threshold
+complete_clip,genuine_day,improved,day,False,1.613799672067901,36,0.9444444444444444,Robust median of sampled cue scores; agreement is not a calibrated probability
+complete_clip,genuine_day,mean_temporal_ablation,day,False,1.453943431712963,36,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+complete_clip,gain045,baseline,night,False,0.7404538194444444,1,,Baseline: first available frame mean threshold
+complete_clip,gain045,improved,night,False,0.7440476190476191,36,0.9444444444444444,Robust median of sampled cue scores; agreement is not a calibrated probability
+complete_clip,gain045,mean_temporal_ablation,night,False,0.6553510416666667,36,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+complete_clip,gain025,baseline,night,False,0.41174189814814816,1,,Baseline: first available frame mean threshold
+complete_clip,gain025,improved,night,False,0.3908479972718254,36,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+complete_clip,gain025,mean_temporal_ablation,night,False,0.36464091435185186,36,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+complete_clip,gain035_noise3,baseline,night,False,0.5766361689814815,1,,Baseline: first available frame mean threshold
+complete_clip,gain035_noise3,improved,night,False,0.5773809523809523,36,1.0,Robust median of sampled cue scores; agreement is not a calibrated probability
+complete_clip,gain035_noise3,mean_temporal_ablation,night,False,0.5105421296296295,36,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged
+complete_clip,power220,baseline,night,False,0.9738027199074075,1,,Baseline: first available frame mean threshold
+complete_clip,power220,improved,ambiguous,True,0.9337953869047618,36,0.4722222222222222,Robust median of sampled cue scores; agreement is not a calibrated probability
+complete_clip,power220,mean_temporal_ablation,night,False,0.8305673611111111,36,,Diagnostic ablation: temporal median of frame means; baseline threshold unchanged

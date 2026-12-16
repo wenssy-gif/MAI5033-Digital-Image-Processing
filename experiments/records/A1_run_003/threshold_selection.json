@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "threshold": 75,
+    "balanced_error": 0.0,
+    "optimal_plateau": [
+      75
+    ]
+  },
+  "improved": {
+    "threshold": 70,
+    "balanced_error": 0.08333333333333333,
+    "optimal_plateau": [
+      70
+    ]
+  }
+}

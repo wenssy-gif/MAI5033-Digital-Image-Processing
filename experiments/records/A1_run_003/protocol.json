@@ -1,0 +1,115 @@
+{
+  "status": "frozen_before_experiments",
+  "source": "Task_A:/street.mp4",
+  "sample_interval_seconds": 1.0,
+  "include_last_frame": true,
+  "calibration_intervals_seconds": [
+    [
+      0,
+      8
+    ],
+    [
+      16,
+      20
+    ]
+  ],
+  "evaluation_intervals_seconds": [
+    [
+      9,
+      15
+    ],
+    [
+      21,
+      35
+    ]
+  ],
+  "interval_convention": "start inclusive, end exclusive",
+  "guard_seconds": [
+    8,
+    15,
+    20
+  ],
+  "genuine_label": "day: human visual observation from Phase 1, not filename inference",
+  "synthetic_label": "low_light; NOT genuine night",
+  "synthetic_cases": [
+    {
+      "id": "gain045",
+      "gain": 0.45,
+      "power": 1.0,
+      "noise_sigma": 0.0
+    },
+    {
+      "id": "gain025",
+      "gain": 0.25,
+      "power": 1.0,
+      "noise_sigma": 0.0
+    },
+    {
+      "id": "gain035_noise3",
+      "gain": 0.35,
+      "power": 1.0,
+      "noise_sigma": 3.0
+    },
+    {
+      "id": "power220",
+      "gain": 1.0,
+      "power": 2.2,
+      "noise_sigma": 0.0
+    }
+  ],
+  "stress_case": {
+    "id": "stress_gain010_noise6",
+    "gain": 0.1,
+    "power": 1.0,
+    "noise_sigma": 6.0,
+    "selection_use": false
+  },
+  "seed": 5033,
+  "detection_threshold_grid": [
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125
+  ],
+  "enhancement_candidates": {
+    "additive_beta": [
+      20,
+      40,
+      60
+    ],
+    "gamma": [
+      0.6,
+      0.75,
+      0.9
+    ],
+    "clahe_clip": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "clahe_tile_grid": [
+      8,
+      8
+    ]
+  },
+  "selection": "Calibration only. Detector: balanced per-condition error plus abstention treated as failure, prefer widest valid threshold plateau midpoint. Enhancement: minimise mean per-condition luminance RMSE to known undegraded source among candidates satisfying mean luma >=250 fraction <=1%, mean RGB any-channel >=250 fraction <=3%, median noise amplification <=3. Preserve failures; do not retune on evaluation. Review calibration visual detail and report trade-offs. No-reference quality claims forbidden.",
+  "dense_temporal_segment_seconds": [
+    22,
+    26
+  ],
+  "notes": "Same original frames and same seeded synthetic images for every method. Adjacent times and derivatives are correlated. Fixed clip decision and transform avoid per-frame switch flicker."
+}

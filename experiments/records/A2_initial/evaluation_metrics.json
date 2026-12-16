@@ -1,0 +1,88 @@
+{
+    "iou_threshold": 0.5,
+    "total_annotated_frames": 14,
+    "ground_truth_faces": 43,
+    "selection_criterion": "Calibration F2, then recall and precision",
+    "selected_method": "baseline",
+    "results": [
+        {
+            "split": "calibration",
+            "method": "baseline",
+            "sample_frames": 6,
+            "true_positives": 25,
+            "false_positives": 1,
+            "false_negatives": 0,
+            "precision": 0.9615,
+            "recall": 1.0,
+            "f1_score": 0.9804,
+            "f2_score": 0.9921,
+            "frames_with_missed_detections": 0
+        },
+        {
+            "split": "calibration",
+            "method": "alternative",
+            "sample_frames": 6,
+            "true_positives": 25,
+            "false_positives": 6,
+            "false_negatives": 0,
+            "precision": 0.8065,
+            "recall": 1.0,
+            "f1_score": 0.8929,
+            "f2_score": 0.9542,
+            "frames_with_missed_detections": 0
+        },
+        {
+            "split": "calibration",
+            "method": "improved",
+            "sample_frames": 6,
+            "true_positives": 25,
+            "false_positives": 7,
+            "false_negatives": 0,
+            "precision": 0.7812,
+            "recall": 1.0,
+            "f1_score": 0.8772,
+            "f2_score": 0.947,
+            "frames_with_missed_detections": 0
+        },
+        {
+            "split": "evaluation",
+            "method": "baseline",
+            "sample_frames": 8,
+            "true_positives": 17,
+            "false_positives": 4,
+            "false_negatives": 1,
+            "precision": 0.8095,
+            "recall": 0.9444,
+            "f1_score": 0.8718,
+            "f2_score": 0.914,
+            "frames_with_missed_detections": 1
+        },
+        {
+            "split": "evaluation",
+            "method": "alternative",
+            "sample_frames": 8,
+            "true_positives": 18,
+            "false_positives": 6,
+            "false_negatives": 0,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1_score": 0.8571,
+            "f2_score": 0.9375,
+            "frames_with_missed_detections": 0
+        },
+        {
+            "split": "evaluation",
+            "method": "improved",
+            "sample_frames": 8,
+            "true_positives": 18,
+            "false_positives": 8,
+            "false_negatives": 0,
+            "precision": 0.6923,
+            "recall": 1.0,
+            "f1_score": 0.8182,
+            "f2_score": 0.9184,
+            "frames_with_missed_detections": 0
+        }
+    ],
+    "limitations": "Manual annotations of sampled frames from one video. Detection matching does not independently verify anonymisation."
+}

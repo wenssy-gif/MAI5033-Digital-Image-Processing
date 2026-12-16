@@ -1,0 +1,47 @@
+{
+    "task_a_execution_seconds": 43.7807,
+    "task_b_execution_seconds": 1.732,
+    "total_execution_seconds": 45.5128,
+    "completed_stages": 7,
+    "stages": [
+        {
+            "stage": "A1 - Day/Night and Enhancement",
+            "status": "completed",
+            "execution_seconds": 1.5926
+        },
+        {
+            "stage": "A2 - Face Privacy Protection",
+            "status": "completed",
+            "execution_seconds": 29.5097
+        },
+        {
+            "stage": "A3 - Presenter Overlay",
+            "status": "completed",
+            "execution_seconds": 4.8907
+        },
+        {
+            "stage": "A4 - Watermark Integration",
+            "status": "completed",
+            "execution_seconds": 3.6649
+        },
+        {
+            "stage": "A5 - End-Screen Integration",
+            "status": "completed",
+            "execution_seconds": 4.1224
+        },
+        {
+            "stage": "B1 - Paragraph Extraction",
+            "status": "completed",
+            "execution_seconds": 0.8565
+        },
+        {
+            "stage": "B2 - Performance Evaluation",
+            "status": "completed",
+            "execution_seconds": 0.8754
+        }
+    ],
+    "timing_scope": "Includes subprocess startup, fresh processing, encoding, verification and evidence generation.",
+    "final_video": "outputs/task_a/a5/task_a_final.mp4",
+    "paragraph_outputs": "outputs/task_b/extraction",
+    "status": "completed"
+}

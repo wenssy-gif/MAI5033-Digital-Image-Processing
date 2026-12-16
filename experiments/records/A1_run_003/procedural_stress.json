@@ -1,0 +1,50 @@
+[
+  {
+    "case": "dark_content_ambiguous_semantics",
+    "classification": {
+      "label": "night",
+      "ambiguous": false,
+      "score": 0.4829799107142857,
+      "sample_count": 1,
+      "agreement": 1.0,
+      "reason": "Robust median of sampled cue scores; agreement is not a calibrated probability"
+    },
+    "stats": {
+      "mean": 42.6171875,
+      "median": 45.0,
+      "p10": 34,
+      "p90": 45,
+      "spread_p90_p10": 11,
+      "stddev": 6.541598970423351,
+      "dark_pct": 100.0,
+      "highlight_pct": 0.0,
+      "saturated_pct": 0.0,
+      "black_pct": 0.0
+    },
+    "meaning": "Procedural stress fixture; no true time-of-day label"
+  },
+  {
+    "case": "dark_scene_bright_glare",
+    "classification": {
+      "label": "day",
+      "ambiguous": false,
+      "score": 1.1488095238095237,
+      "sample_count": 1,
+      "agreement": 1.0,
+      "reason": "Robust median of sampled cue scores; agreement is not a calibrated probability"
+    },
+    "stats": {
+      "mean": 102.5,
+      "median": 20.0,
+      "p10": 20,
+      "p90": 240,
+      "spread_p90_p10": 220,
+      "stddev": 106.50704202070396,
+      "dark_pct": 62.5,
+      "highlight_pct": 0.0,
+      "saturated_pct": 0.0,
+      "black_pct": 0.0
+    },
+    "meaning": "Procedural stress fixture; no true time-of-day label"
+  }
+]

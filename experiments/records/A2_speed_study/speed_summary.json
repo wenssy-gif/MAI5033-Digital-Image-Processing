@@ -1,0 +1,48 @@
+{
+    "sample_frames": 8,
+    "repeats_per_method_per_frame": 3,
+    "confidence_threshold": 0.45,
+    "mask": "feathered_rectangle",
+    "methods": {
+        "1.0": {
+            "mean_processing_ms": 51.6873,
+            "estimated_blur_only_fps": 19.35,
+            "speedup_vs_full_resolution": 1.0,
+            "time_reduction_percentage": 0.0,
+            "mean_face_mae": 0.0,
+            "worst_face_mae": 0.0,
+            "mean_original_edge_energy": 10.8494,
+            "mean_reference_edge_energy": 1.0465,
+            "mean_candidate_edge_energy": 1.0465,
+            "annotated_faces_measured": 34,
+            "detected_core_check": true
+        },
+        "0.5": {
+            "mean_processing_ms": 8.4423,
+            "estimated_blur_only_fps": 118.45,
+            "speedup_vs_full_resolution": 6.1224,
+            "time_reduction_percentage": 83.67,
+            "mean_face_mae": 0.3152,
+            "worst_face_mae": 0.7408,
+            "mean_original_edge_energy": 10.8494,
+            "mean_reference_edge_energy": 1.0465,
+            "mean_candidate_edge_energy": 1.0319,
+            "annotated_faces_measured": 34,
+            "detected_core_check": true
+        },
+        "0.25": {
+            "mean_processing_ms": 2.671,
+            "estimated_blur_only_fps": 374.39,
+            "speedup_vs_full_resolution": 19.3513,
+            "time_reduction_percentage": 94.83,
+            "mean_face_mae": 0.6543,
+            "worst_face_mae": 1.6077,
+            "mean_original_edge_energy": 10.8494,
+            "mean_reference_edge_energy": 1.0465,
+            "mean_candidate_edge_energy": 1.0495,
+            "annotated_faces_measured": 34,
+            "detected_core_check": true
+        }
+    },
+    "limitations": "Sampled blur-only benchmark, excluding video decoding, detection and encoding. MAE and edge energy are image quality proxies, not proof of anonymisation. Human visual review remains necessary."
+}

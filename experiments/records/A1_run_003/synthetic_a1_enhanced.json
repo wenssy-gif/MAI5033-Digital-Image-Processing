@@ -1,0 +1,125 @@
+{
+  "source": "development-workspace/evaluation/task_a/a1/run_003/synthetic_gain035_noise3_22s_26s.mp4",
+  "output": "development-workspace/evaluation/task_a/a1/run_003/synthetic_a1_enhanced.mp4",
+  "decision": {
+    "label": "night",
+    "ambiguous": false,
+    "score": 0.4880952380952381,
+    "sample_count": 5,
+    "agreement": 1.0,
+    "reason": "Robust median of sampled cue scores; agreement is not a calibrated probability"
+  },
+  "action": "fixed_luminance_enhancement_video_only",
+  "samples": [
+    {
+      "frame": 0,
+      "time_seconds": 0.0,
+      "mean": 25.93314670138889,
+      "median": 20.0,
+      "p10": 1,
+      "p90": 62,
+      "spread_p90_p10": 61,
+      "stddev": 24.97105644494727,
+      "dark_pct": 78.19010416666666,
+      "highlight_pct": 0.0,
+      "saturated_pct": 0.0,
+      "black_pct": 4.611545138888888
+    },
+    {
+      "frame": 30,
+      "time_seconds": 1.0,
+      "mean": 30.48683159722222,
+      "median": 29.0,
+      "p10": 1,
+      "p90": 62,
+      "spread_p90_p10": 61,
+      "stddev": 23.011778955360896,
+      "dark_pct": 76.09809027777777,
+      "highlight_pct": 0.0,
+      "saturated_pct": 0.0,
+      "black_pct": 3.232204861111111
+    },
+    {
+      "frame": 60,
+      "time_seconds": 2.0,
+      "mean": 34.53110677083333,
+      "median": 33.0,
+      "p10": 7,
+      "p90": 64,
+      "spread_p90_p10": 57,
+      "stddev": 21.566125405545087,
+      "dark_pct": 72.87456597222223,
+      "highlight_pct": 0.0,
+      "saturated_pct": 0.0,
+      "black_pct": 1.1098090277777777
+    },
+    {
+      "frame": 90,
+      "time_seconds": 3.0,
+      "mean": 32.7986328125,
+      "median": 31.0,
+      "p10": 5,
+      "p90": 61,
+      "spread_p90_p10": 56,
+      "stddev": 20.78092058733653,
+      "dark_pct": 76.12977430555556,
+      "highlight_pct": 0.0,
+      "saturated_pct": 0.0,
+      "black_pct": 0.9930555555555556
+    },
+    {
+      "frame": 119,
+      "time_seconds": 3.966666666666667,
+      "mean": 36.725026041666666,
+      "median": 37.0,
+      "p10": 13,
+      "p90": 61,
+      "spread_p90_p10": 48,
+      "stddev": 18.84521671782214,
+      "dark_pct": 73.03168402777777,
+      "highlight_pct": 0.0,
+      "saturated_pct": 0.0,
+      "black_pct": 0.3567708333333333
+    }
+  ],
+  "config": {
+    "detector": {
+      "threshold": 70,
+      "ambiguity_margin": 0.08,
+      "minimum_agreement": 0.7,
+      "dark_percentage_boundary": 55,
+      "median_ratio": 0.9,
+      "p90_ratio": 1.8,
+      "analysis_width": 640,
+      "sample_interval_seconds": 1.0
+    },
+    "baseline_threshold": 75,
+    "enhancement": {
+      "method": "gamma",
+      "parameter": 0.6,
+      "tile_grid": [
+        8,
+        8
+      ]
+    },
+    "selection_source": "calibration temporal blocks only; synthetic exposure recovery objective",
+    "limitations": "No real night validation; ambiguous clips pass through unchanged and require review"
+  },
+  "analysis_seconds": 0.05645933399500791,
+  "processing_seconds": 0.5955953750089975,
+  "end_to_end_seconds": 0.6975089999905322,
+  "processing_fps": 201.47906621703902,
+  "verification": {
+    "fps": 30.0,
+    "frames": 120,
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 4.0,
+    "backend": "FFMPEG",
+    "decoded_frames": 120,
+    "verified": true
+  },
+  "source_sha256": "41eeffb0dd57464cb0e7893045ca75410be53d717d5936df3f0cc7640650eacc",
+  "output_sha256": "86ef2ad20d1574e91e7ff2623edf0d37fdbfbb2812f2747f10fccd9abe56cfe0",
+  "limitation": "Brightness-based day/night proxy; no validation on genuine nighttime footage"
+}

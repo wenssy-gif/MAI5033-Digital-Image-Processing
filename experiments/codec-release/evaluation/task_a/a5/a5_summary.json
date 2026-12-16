@@ -1,0 +1,28 @@
+{
+    "street_frames": 1034,
+    "endscreen_frames": 599,
+    "total_frames": 1633,
+    "resolution": [
+        1280,
+        720
+    ],
+    "fps": 30.0,
+    "street_duration_seconds": 34.4667,
+    "endscreen_duration_seconds": 19.9667,
+    "total_duration_seconds": 54.4333,
+    "transition_frame": 1034,
+    "transition_time_seconds": 34.4667,
+    "transition_method": "direct_cut",
+    "additional_endscreen_overlays": false,
+    "processing_seconds": 11.2347,
+    "processing_fps": 145.35,
+    "video_verification": {
+        "expected_frames": 1633,
+        "decoded_frames": 1633,
+        "output_fps": 30.0,
+        "shape_errors": 0,
+        "passed": true
+    },
+    "audio_preserved": false,
+    "output": "outputs/task_a/a5/task_a_final.mp4"
+}

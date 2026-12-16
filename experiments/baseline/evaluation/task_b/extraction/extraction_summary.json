@@ -1,0 +1,107 @@
+{
+    "pages_processed": 8,
+    "total_paragraphs": 54,
+    "total_photographs_excluded": 2,
+    "total_tables_excluded": 2,
+    "processing_seconds": 0.7381,
+    "reading_order": "column_first_top_to_bottom",
+    "filename_specific_rules": false,
+    "pages": [
+        {
+            "page": "001.png",
+            "resolution": [
+                1654,
+                2339
+            ],
+            "columns": 1,
+            "paragraphs": 6,
+            "photographs_excluded": 0,
+            "tables_excluded": 0,
+            "processing_seconds": 0.1545
+        },
+        {
+            "page": "002.png",
+            "resolution": [
+                1654,
+                2339
+            ],
+            "columns": 3,
+            "paragraphs": 8,
+            "photographs_excluded": 0,
+            "tables_excluded": 0,
+            "processing_seconds": 0.0903
+        },
+        {
+            "page": "003.png",
+            "resolution": [
+                1654,
+                2339
+            ],
+            "columns": 2,
+            "paragraphs": 7,
+            "photographs_excluded": 0,
+            "tables_excluded": 0,
+            "processing_seconds": 0.0791
+        },
+        {
+            "page": "004.png",
+            "resolution": [
+                1654,
+                2339
+            ],
+            "columns": 2,
+            "paragraphs": 7,
+            "photographs_excluded": 0,
+            "tables_excluded": 1,
+            "processing_seconds": 0.0853
+        },
+        {
+            "page": "005.png",
+            "resolution": [
+                1654,
+                2339
+            ],
+            "columns": 1,
+            "paragraphs": 4,
+            "photographs_excluded": 1,
+            "tables_excluded": 0,
+            "processing_seconds": 0.0807
+        },
+        {
+            "page": "006.png",
+            "resolution": [
+                1654,
+                2339
+            ],
+            "columns": 3,
+            "paragraphs": 8,
+            "photographs_excluded": 0,
+            "tables_excluded": 0,
+            "processing_seconds": 0.0816
+        },
+        {
+            "page": "007.png",
+            "resolution": [
+                1654,
+                2339
+            ],
+            "columns": 2,
+            "paragraphs": 7,
+            "photographs_excluded": 1,
+            "tables_excluded": 0,
+            "processing_seconds": 0.0802
+        },
+        {
+            "page": "008.png",
+            "resolution": [
+                1654,
+                2339
+            ],
+            "columns": 2,
+            "paragraphs": 7,
+            "photographs_excluded": 0,
+            "tables_excluded": 1,
+            "processing_seconds": 0.0835
+        }
+    ]
+}

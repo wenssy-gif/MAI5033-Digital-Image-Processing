@@ -1,0 +1,24 @@
+{
+    "confidence_threshold": 0.45,
+    "sample_frames": 8,
+    "padding": 0.2,
+    "feather": 0.2,
+    "methods": {
+        "rectangular_baseline": {
+            "mean_changed_pixel_percentage": 5.4004,
+            "mean_processing_ms": 50.3236,
+            "core_coverage_check": "Not measured"
+        },
+        "feathered_rectangle": {
+            "mean_changed_pixel_percentage": 7.2399,
+            "mean_processing_ms": 54.7362,
+            "core_coverage_check": true
+        },
+        "feathered_ellipse": {
+            "mean_changed_pixel_percentage": 10.7559,
+            "mean_processing_ms": 84.165,
+            "core_coverage_check": true
+        }
+    },
+    "limitations": "Mask coverage is measured relative to detected face boxes, not proof of anonymisation. Feathered methods may alter more background. Timing measurements are preliminary."
+}
