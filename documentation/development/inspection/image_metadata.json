@@ -1,0 +1,137 @@
+[
+  {
+    "path": "Task_A:/watermark1.png",
+    "width": 666,
+    "height": 375,
+    "channels": 4,
+    "dtype": "uint8",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "unique_count": 17,
+      "transparent_pixels": 203191,
+      "partial_pixels": 6309,
+      "opaque_pixels": 40250
+    }
+  },
+  {
+    "path": "Task_A:/watermark2.png",
+    "width": 666,
+    "height": 375,
+    "channels": 4,
+    "dtype": "uint8",
+    "alpha": {
+      "min": 0,
+      "max": 255,
+      "unique_count": 17,
+      "transparent_pixels": 244723,
+      "partial_pixels": 698,
+      "opaque_pixels": 4329
+    }
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/001.png",
+    "width": 1654,
+    "height": 2339,
+    "channels": 3,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/002.png",
+    "width": 1654,
+    "height": 2339,
+    "channels": 3,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/003.png",
+    "width": 1654,
+    "height": 2339,
+    "channels": 3,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/004.png",
+    "width": 1654,
+    "height": 2339,
+    "channels": 3,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/005.png",
+    "width": 1654,
+    "height": 2339,
+    "channels": 3,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/006.png",
+    "width": 1654,
+    "height": 2339,
+    "channels": 3,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/007.png",
+    "width": 1654,
+    "height": 2339,
+    "channels": 3,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/008.png",
+    "width": 1654,
+    "height": 2339,
+    "channels": 3,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 1.png",
+    "width": 706,
+    "height": 839,
+    "channels": 1,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 2.png",
+    "width": 706,
+    "height": 609,
+    "channels": 1,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 3.png",
+    "width": 702,
+    "height": 379,
+    "channels": 1,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 4.png",
+    "width": 701,
+    "height": 132,
+    "channels": 1,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 5.png",
+    "width": 706,
+    "height": 576,
+    "channels": 1,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 6.png",
+    "width": 708,
+    "height": 457,
+    "channels": 1,
+    "dtype": "uint8"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 7.png",
+    "width": 706,
+    "height": 530,
+    "channels": 1,
+    "dtype": "uint8"
+  }
+]

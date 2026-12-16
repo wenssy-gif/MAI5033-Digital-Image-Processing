@@ -1,0 +1,394 @@
+[
+  {
+    "path": "Task_A:/endscreen.mp4",
+    "opened": true,
+    "backend": "FFMPEG",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "reported_frames": 599,
+    "nominal_duration_seconds": 19.966666666666665,
+    "fourcc": "h264",
+    "fourcc_integer": 875967080,
+    "samples": [
+      {
+        "frame": 0,
+        "nominal_time_seconds": 0.0,
+        "reported_time_ms": 0.0,
+        "mean_gray": 232.63814453125,
+        "p10_gray": 222.0,
+        "p50_gray": 236.0,
+        "p90_gray": 242.0,
+        "path": "evaluation/task_a/inspection/frames/endscreen_frame_000000.png"
+      },
+      {
+        "frame": 60,
+        "nominal_time_seconds": 2.0,
+        "reported_time_ms": 2000.0,
+        "mean_gray": 224.48069227430557,
+        "p10_gray": 222.0,
+        "p50_gray": 235.0,
+        "p90_gray": 240.0,
+        "path": "evaluation/task_a/inspection/frames/endscreen_frame_000060.png"
+      },
+      {
+        "frame": 150,
+        "nominal_time_seconds": 5.0,
+        "reported_time_ms": 5000.0,
+        "mean_gray": 227.29355577256945,
+        "p10_gray": 221.0,
+        "p50_gray": 236.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/endscreen_frame_000150.png"
+      },
+      {
+        "frame": 299,
+        "nominal_time_seconds": 9.966666666666667,
+        "reported_time_ms": 9966.666666666666,
+        "mean_gray": 224.79305013020834,
+        "p10_gray": 218.0,
+        "p50_gray": 232.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/endscreen_frame_000299.png"
+      },
+      {
+        "frame": 448,
+        "nominal_time_seconds": 14.933333333333334,
+        "reported_time_ms": 14933.333333333334,
+        "mean_gray": 225.35055772569444,
+        "p10_gray": 218.0,
+        "p50_gray": 235.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/endscreen_frame_000448.png"
+      },
+      {
+        "frame": 538,
+        "nominal_time_seconds": 17.933333333333334,
+        "reported_time_ms": 17933.333333333332,
+        "mean_gray": 225.047314453125,
+        "p10_gray": 219.0,
+        "p50_gray": 233.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/endscreen_frame_000538.png"
+      },
+      {
+        "frame": 580,
+        "nominal_time_seconds": 19.333333333333332,
+        "reported_time_ms": 19333.333333333332,
+        "mean_gray": 224.77721245659723,
+        "p10_gray": 219.0,
+        "p50_gray": 233.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/endscreen_frame_000580.png"
+      },
+      {
+        "frame": 598,
+        "nominal_time_seconds": 19.933333333333334,
+        "reported_time_ms": 19933.333333333332,
+        "mean_gray": 224.82379340277777,
+        "p10_gray": 219.0,
+        "p50_gray": 233.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/endscreen_frame_000598.png"
+      }
+    ],
+    "decoded_frames": 599,
+    "decode_seconds": 0.3049124590033898,
+    "shape_errors": 0,
+    "frame_count_matches": true
+  },
+  {
+    "path": "Task_A:/part_a_sample.avi",
+    "opened": true,
+    "backend": "FFMPEG",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "reported_frames": 1633,
+    "nominal_duration_seconds": 54.43333333333333,
+    "fourcc": "FMP4",
+    "fourcc_integer": 877677894,
+    "samples": [
+      {
+        "frame": 0,
+        "nominal_time_seconds": 0.0,
+        "reported_time_ms": 0.0,
+        "mean_gray": 124.622421875,
+        "p10_gray": 19.0,
+        "p50_gray": 135.0,
+        "p90_gray": 205.0,
+        "path": "evaluation/task_a/inspection/frames/part_a_sample_frame_000000.png"
+      },
+      {
+        "frame": 163,
+        "nominal_time_seconds": 5.433333333333334,
+        "reported_time_ms": 5433.333333333334,
+        "mean_gray": 117.25345377604167,
+        "p10_gray": 13.0,
+        "p50_gray": 123.0,
+        "p90_gray": 205.0,
+        "path": "evaluation/task_a/inspection/frames/part_a_sample_frame_000163.png"
+      },
+      {
+        "frame": 408,
+        "nominal_time_seconds": 13.6,
+        "reported_time_ms": 13600.0,
+        "mean_gray": 100.12734483506945,
+        "p10_gray": 4.0,
+        "p50_gray": 91.0,
+        "p90_gray": 207.0,
+        "path": "evaluation/task_a/inspection/frames/part_a_sample_frame_000408.png"
+      },
+      {
+        "frame": 816,
+        "nominal_time_seconds": 27.2,
+        "reported_time_ms": 27200.0,
+        "mean_gray": 108.52634874131944,
+        "p10_gray": 42.0,
+        "p50_gray": 103.0,
+        "p90_gray": 188.0,
+        "path": "evaluation/task_a/inspection/frames/part_a_sample_frame_000816.png"
+      },
+      {
+        "frame": 1224,
+        "nominal_time_seconds": 40.8,
+        "reported_time_ms": 40800.0,
+        "mean_gray": 225.36240559895833,
+        "p10_gray": 219.0,
+        "p50_gray": 233.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/part_a_sample_frame_001224.png"
+      },
+      {
+        "frame": 1469,
+        "nominal_time_seconds": 48.96666666666667,
+        "reported_time_ms": 48966.66666666667,
+        "mean_gray": 224.85513237847223,
+        "p10_gray": 218.0,
+        "p50_gray": 234.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/part_a_sample_frame_001469.png"
+      },
+      {
+        "frame": 1583,
+        "nominal_time_seconds": 52.766666666666666,
+        "reported_time_ms": 52766.666666666664,
+        "mean_gray": 224.6455295138889,
+        "p10_gray": 218.0,
+        "p50_gray": 233.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/part_a_sample_frame_001583.png"
+      },
+      {
+        "frame": 1632,
+        "nominal_time_seconds": 54.4,
+        "reported_time_ms": 54400.0,
+        "mean_gray": 224.6034450954861,
+        "p10_gray": 218.0,
+        "p50_gray": 233.0,
+        "p90_gray": 253.0,
+        "path": "evaluation/task_a/inspection/frames/part_a_sample_frame_001632.png"
+      }
+    ],
+    "decoded_frames": 1633,
+    "decode_seconds": 0.7776688749872847,
+    "shape_errors": 0,
+    "frame_count_matches": true
+  },
+  {
+    "path": "Task_A:/street.mp4",
+    "opened": true,
+    "backend": "FFMPEG",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "reported_frames": 1034,
+    "nominal_duration_seconds": 34.46666666666667,
+    "fourcc": "h264",
+    "fourcc_integer": 875967080,
+    "samples": [
+      {
+        "frame": 0,
+        "nominal_time_seconds": 0.0,
+        "reported_time_ms": 0.0,
+        "mean_gray": 123.09531358506945,
+        "p10_gray": 20.0,
+        "p50_gray": 130.0,
+        "p90_gray": 207.0,
+        "path": "evaluation/task_a/inspection/frames/street_frame_000000.png"
+      },
+      {
+        "frame": 103,
+        "nominal_time_seconds": 3.433333333333333,
+        "reported_time_ms": 3433.3333333333335,
+        "mean_gray": 117.76798394097223,
+        "p10_gray": 16.0,
+        "p50_gray": 120.0,
+        "p90_gray": 206.0,
+        "path": "evaluation/task_a/inspection/frames/street_frame_000103.png"
+      },
+      {
+        "frame": 258,
+        "nominal_time_seconds": 8.6,
+        "reported_time_ms": 8600.0,
+        "mean_gray": 115.86011284722223,
+        "p10_gray": 16.0,
+        "p50_gray": 114.0,
+        "p90_gray": 211.0,
+        "path": "evaluation/task_a/inspection/frames/street_frame_000258.png"
+      },
+      {
+        "frame": 516,
+        "nominal_time_seconds": 17.2,
+        "reported_time_ms": 17200.0,
+        "mean_gray": 80.55270290798612,
+        "p10_gray": 5.0,
+        "p50_gray": 57.0,
+        "p90_gray": 188.0,
+        "path": "evaluation/task_a/inspection/frames/street_frame_000516.png"
+      },
+      {
+        "frame": 775,
+        "nominal_time_seconds": 25.833333333333332,
+        "reported_time_ms": 25833.333333333336,
+        "mean_gray": 106.47906575520834,
+        "p10_gray": 38.0,
+        "p50_gray": 106.0,
+        "p90_gray": 180.0,
+        "path": "evaluation/task_a/inspection/frames/street_frame_000775.png"
+      },
+      {
+        "frame": 930,
+        "nominal_time_seconds": 31.0,
+        "reported_time_ms": 31000.0,
+        "mean_gray": 119.92017903645834,
+        "p10_gray": 50.0,
+        "p50_gray": 114.0,
+        "p90_gray": 201.0,
+        "path": "evaluation/task_a/inspection/frames/street_frame_000930.png"
+      },
+      {
+        "frame": 1002,
+        "nominal_time_seconds": 33.4,
+        "reported_time_ms": 33400.0,
+        "mean_gray": 137.502802734375,
+        "p10_gray": 78.0,
+        "p50_gray": 136.0,
+        "p90_gray": 201.0,
+        "path": "evaluation/task_a/inspection/frames/street_frame_001002.png"
+      },
+      {
+        "frame": 1033,
+        "nominal_time_seconds": 34.43333333333333,
+        "reported_time_ms": 34433.333333333336,
+        "mean_gray": 137.51310872395834,
+        "p10_gray": 79.0,
+        "p50_gray": 137.0,
+        "p90_gray": 198.0,
+        "path": "evaluation/task_a/inspection/frames/street_frame_001033.png"
+      }
+    ],
+    "decoded_frames": 1034,
+    "decode_seconds": 0.7319743749976624,
+    "shape_errors": 0,
+    "frame_count_matches": true
+  },
+  {
+    "path": "Task_A:/talking.mp4",
+    "opened": true,
+    "backend": "FFMPEG",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "reported_frames": 465,
+    "nominal_duration_seconds": 15.5,
+    "fourcc": "h264",
+    "fourcc_integer": 875967080,
+    "samples": [
+      {
+        "frame": 0,
+        "nominal_time_seconds": 0.0,
+        "reported_time_ms": 0.0,
+        "mean_gray": 169.59990342881943,
+        "p10_gray": 102.0,
+        "p50_gray": 185.0,
+        "p90_gray": 208.0,
+        "path": "evaluation/task_a/inspection/frames/talking_frame_000000.png"
+      },
+      {
+        "frame": 46,
+        "nominal_time_seconds": 1.5333333333333334,
+        "reported_time_ms": 1533.3333333333335,
+        "mean_gray": 169.4414594184028,
+        "p10_gray": 104.0,
+        "p50_gray": 185.0,
+        "p90_gray": 208.0,
+        "path": "evaluation/task_a/inspection/frames/talking_frame_000046.png"
+      },
+      {
+        "frame": 116,
+        "nominal_time_seconds": 3.8666666666666667,
+        "reported_time_ms": 3866.6666666666665,
+        "mean_gray": 170.64956380208332,
+        "p10_gray": 109.0,
+        "p50_gray": 185.0,
+        "p90_gray": 208.0,
+        "path": "evaluation/task_a/inspection/frames/talking_frame_000116.png"
+      },
+      {
+        "frame": 232,
+        "nominal_time_seconds": 7.733333333333333,
+        "reported_time_ms": 7733.333333333333,
+        "mean_gray": 168.62656032986112,
+        "p10_gray": 104.0,
+        "p50_gray": 183.0,
+        "p90_gray": 208.0,
+        "path": "evaluation/task_a/inspection/frames/talking_frame_000232.png"
+      },
+      {
+        "frame": 348,
+        "nominal_time_seconds": 11.6,
+        "reported_time_ms": 11600.000000000002,
+        "mean_gray": 171.4921527777778,
+        "p10_gray": 108.0,
+        "p50_gray": 186.0,
+        "p90_gray": 208.0,
+        "path": "evaluation/task_a/inspection/frames/talking_frame_000348.png"
+      },
+      {
+        "frame": 418,
+        "nominal_time_seconds": 13.933333333333334,
+        "reported_time_ms": 13933.333333333334,
+        "mean_gray": 170.00857530381944,
+        "p10_gray": 104.0,
+        "p50_gray": 187.0,
+        "p90_gray": 207.0,
+        "path": "evaluation/task_a/inspection/frames/talking_frame_000418.png"
+      },
+      {
+        "frame": 450,
+        "nominal_time_seconds": 15.0,
+        "reported_time_ms": 15000.0,
+        "mean_gray": 169.5080978732639,
+        "p10_gray": 103.0,
+        "p50_gray": 186.0,
+        "p90_gray": 207.0,
+        "path": "evaluation/task_a/inspection/frames/talking_frame_000450.png"
+      },
+      {
+        "frame": 464,
+        "nominal_time_seconds": 15.466666666666667,
+        "reported_time_ms": 15466.666666666666,
+        "mean_gray": 169.29379014756944,
+        "p10_gray": 102.0,
+        "p50_gray": 186.0,
+        "p90_gray": 207.0,
+        "path": "evaluation/task_a/inspection/frames/talking_frame_000464.png"
+      }
+    ],
+    "decoded_frames": 465,
+    "decode_seconds": 0.36336062499321997,
+    "shape_errors": 0,
+    "frame_count_matches": true
+  }
+]

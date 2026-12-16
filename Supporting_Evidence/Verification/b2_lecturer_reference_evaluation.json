@@ -1,0 +1,134 @@
+{
+    "pages": [
+        {
+            "page": "001.png",
+            "baseline_regions": 6,
+            "improved_regions": 6,
+            "column_first_order": true
+        },
+        {
+            "page": "002.png",
+            "baseline_regions": 1,
+            "improved_regions": 8,
+            "column_first_order": true
+        },
+        {
+            "page": "003.png",
+            "baseline_regions": 1,
+            "improved_regions": 7,
+            "column_first_order": true
+        },
+        {
+            "page": "004.png",
+            "baseline_regions": 1,
+            "improved_regions": 7,
+            "column_first_order": true
+        },
+        {
+            "page": "005.png",
+            "baseline_regions": 5,
+            "improved_regions": 4,
+            "column_first_order": true
+        },
+        {
+            "page": "006.png",
+            "baseline_regions": 1,
+            "improved_regions": 8,
+            "column_first_order": true
+        },
+        {
+            "page": "007.png",
+            "baseline_regions": 1,
+            "improved_regions": 7,
+            "column_first_order": true
+        },
+        {
+            "page": "008.png",
+            "baseline_regions": 1,
+            "improved_regions": 7,
+            "column_first_order": true
+        }
+    ],
+    "pixel_exact_crops": 54,
+    "iou_threshold": 0.5,
+    "reference_page": "008.png",
+    "reference_paragraphs": 7,
+    "baseline": {
+        "true_positives": 0,
+        "false_positives": 1,
+        "false_negatives": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0,
+        "mean_matched_iou": null
+    },
+    "improved": {
+        "true_positives": 7,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "mean_matched_iou": 0.7996
+    },
+    "reference_results": [
+        {
+            "predicted_paragraph": 1,
+            "reference_paragraph": 1,
+            "iou": 0.8742,
+            "foreground_retention": 1.0,
+            "foreground_contamination": 0.0,
+            "correct_order": true
+        },
+        {
+            "predicted_paragraph": 2,
+            "reference_paragraph": 2,
+            "iou": 0.8444,
+            "foreground_retention": 1.0,
+            "foreground_contamination": 0.0,
+            "correct_order": true
+        },
+        {
+            "predicted_paragraph": 3,
+            "reference_paragraph": 3,
+            "iou": 0.7964,
+            "foreground_retention": 1.0,
+            "foreground_contamination": 0.0,
+            "correct_order": true
+        },
+        {
+            "predicted_paragraph": 4,
+            "reference_paragraph": 4,
+            "iou": 0.5998,
+            "foreground_retention": 1.0,
+            "foreground_contamination": 0.0,
+            "correct_order": true
+        },
+        {
+            "predicted_paragraph": 5,
+            "reference_paragraph": 5,
+            "iou": 0.8398,
+            "foreground_retention": 1.0,
+            "foreground_contamination": 0.0,
+            "correct_order": true
+        },
+        {
+            "predicted_paragraph": 6,
+            "reference_paragraph": 6,
+            "iou": 0.8133,
+            "foreground_retention": 1.0,
+            "foreground_contamination": 0.0,
+            "correct_order": true
+        },
+        {
+            "predicted_paragraph": 7,
+            "reference_paragraph": 7,
+            "iou": 0.8294,
+            "foreground_retention": 1.0,
+            "foreground_contamination": 0.0,
+            "correct_order": true
+        }
+    ],
+    "correctly_ordered_references": 7,
+    "limitations": "Quantitative detection metrics use page 008 references only. Other pages require separate ground-truth verification. All supplied pages were available during development."
+}

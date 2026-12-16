@@ -1,0 +1,112 @@
+[
+  {
+    "path": "Digital Image Processing Project.pdf",
+    "bytes": 461027,
+    "sha256": "1f4cde3f47089efe115f368378c7473a1d6e09626716751aafdb045c971c0a84"
+  },
+  {
+    "path": "Task_A:/endscreen.mp4",
+    "bytes": 1561927,
+    "sha256": "827069758891b317b11eaddb8af9ad0ff2c1ae71db3b8a9330f3c73df80ac865"
+  },
+  {
+    "path": "Task_A:/part_a_sample.avi",
+    "bytes": 41194822,
+    "sha256": "906006374d97e5b35952b1b063244798115065d2331d1a6120af4386ce149fe4"
+  },
+  {
+    "path": "Task_A:/street.mp4",
+    "bytes": 12320236,
+    "sha256": "09fbf97a3b7cd131f09befb39c70b019eae5990c125e11240b25569518f018b6"
+  },
+  {
+    "path": "Task_A:/talking.mp4",
+    "bytes": 2164085,
+    "sha256": "565730e4d8026eb709e069f6618530ff3e80c8fdbc36583c85643fa83fbce1f7"
+  },
+  {
+    "path": "Task_A:/watermark1.png",
+    "bytes": 18039,
+    "sha256": "2ba48b7e71b188812fbe5fa09fc5eba7b73dc5c3fff76226fa6792665f11c9a2"
+  },
+  {
+    "path": "Task_A:/watermark2.png",
+    "bytes": 3715,
+    "sha256": "c1e3eea6da204ee1fd45ee44ed4d2d23fcf64a565ca2619adef59b742ff5a054"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/001.png",
+    "bytes": 255803,
+    "sha256": "5623446df2c9894aaa5ff0c34699b508af54751c1ba6aedc7116b28a6156592a"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/002.png",
+    "bytes": 289149,
+    "sha256": "a9181a82e7ad98d80e6b81992de0533222da123efe1adeb71aa09d162f54c35b"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/003.png",
+    "bytes": 297771,
+    "sha256": "0b596a5e870c66a11902a060e51e0c85f0ad1bdab9a204f1902c4cd50805861b"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/004.png",
+    "bytes": 315179,
+    "sha256": "0878b769078555447d2cb3c1de6f7459274c87bc55d077b166f19786f8e371f1"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/005.png",
+    "bytes": 511858,
+    "sha256": "adb009aed3fdc1deb6a63213970a53ff4d520e8c7d289f86c7f80b7545d297ab"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/006.png",
+    "bytes": 287197,
+    "sha256": "1a659085e2887a8a475a4c8a2b40cd2efc1280b0f9f7ab1db94a780dabd1435f"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/007.png",
+    "bytes": 376418,
+    "sha256": "c4120e1018dcdef99093740f7d9955cb71bdbb6564dbf7b9294daad9569ae83e"
+  },
+  {
+    "path": "Task_B:/Converted Paper (8)/008.png",
+    "bytes": 311663,
+    "sha256": "7f820db8d36a0d23595910638545cbf12e5887af09d76b282c3a2d1cdac3d910"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 1.png",
+    "bytes": 126017,
+    "sha256": "09fe1abb03eced0b80e0ed13217e551dc38b810fafb86299bdf7bed3d9ec98d6"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 2.png",
+    "bytes": 85498,
+    "sha256": "e8103df6b3d637af663453ff62999c54d25936e3939be81115e48729380c2e80"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 3.png",
+    "bytes": 50387,
+    "sha256": "20c5522234427cc2b7bdc4e10219311b1019fc3ee6a5a9e9eabe9301486294be"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 4.png",
+    "bytes": 12713,
+    "sha256": "a92feeb15ce96683c30b4c148507636321e992d66e6745372922e233325701db"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 5.png",
+    "bytes": 85246,
+    "sha256": "2307615040506f263b1ad6468a5e79ed474c543ecf972b2e5725cda964186331"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 6.png",
+    "bytes": 64093,
+    "sha256": "88bce86c4573c25cb30753a76b472f5f4b78525ef046cda720a367528b0ea754"
+  },
+  {
+    "path": "Task_B:/Sample outputs from 008.png/paragraph 7.png",
+    "bytes": 74475,
+    "sha256": "0a982ae035e3bbef4ab536b8eaa6776b792db8d2803326e4b21c73fb0ed689ea"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "frame": 0,
+    "watermark": 1,
+    "candidate_xywh": [
+      1110,
+      20,
+      150,
+      80
+    ],
+    "mae_all_pixels": 5.232366993464052,
+    "mae_visible_ink": 4.343487807696753,
+    "fitted_global_opacity": 0.9698282408537878
+  },
+  {
+    "frame": 0,
+    "watermark": 2,
+    "candidate_xywh": [
+      1110,
+      620,
+      150,
+      80
+    ],
+    "mae_all_pixels": 4.54123366013072,
+    "mae_visible_ink": 3.015103980986334,
+    "fitted_global_opacity": 0.9912534126858566
+  },
+  {
+    "frame": 163,
+    "watermark": 1,
+    "candidate_xywh": [
+      1110,
+      20,
+      150,
+      80
+    ],
+    "mae_all_pixels": 3.898867211328976,
+    "mae_visible_ink": 2.7364870244102883,
+    "fitted_global_opacity": 0.9846729867041383
+  },
+  {
+    "frame": 163,
+    "watermark": 2,
+    "candidate_xywh": [
+      1110,
+      620,
+      150,
+      80
+    ],
+    "mae_all_pixels": 2.7443367102396516,
+    "mae_visible_ink": 1.9012953060011888,
+    "fitted_global_opacity": 0.9987407695226447
+  },
+  {
+    "frame": 408,
+    "watermark": 1,
+    "candidate_xywh": [
+      1110,
+      20,
+      150,
+      80
+    ],
+    "mae_all_pixels": 3.844968409586057,
+    "mae_visible_ink": 2.913333204925716,
+    "fitted_global_opacity": 0.985491527973181
+  },
+  {
+    "frame": 408,
+    "watermark": 2,
+    "candidate_xywh": [
+      1110,
+      620,
+      150,
+      80
+    ],
+    "mae_all_pixels": 2.5303623093681913,
+    "mae_visible_ink": 2.591800356506239,
+    "fitted_global_opacity": 0.9759402611835201
+  },
+  {
+    "frame": 816,
+    "watermark": 1,
+    "candidate_xywh": [
+      1110,
+      20,
+      150,
+      80
+    ],
+    "mae_all_pixels": 2.814242374727669,
+    "mae_visible_ink": 1.4431475275113321,
+    "fitted_global_opacity": 0.9885355855263376
+  },
+  {
+    "frame": 816,
+    "watermark": 2,
+    "candidate_xywh": [
+      1110,
+      620,
+      150,
+      80
+    ],
+    "mae_all_pixels": 3.1335847494553377,
+    "mae_visible_ink": 2.0050386215092098,
+    "fitted_global_opacity": 0.9836815933539836
+  },
+  {
+    "frame": 1033,
+    "watermark": 1,
+    "candidate_xywh": [
+      1110,
+      20,
+      150,
+      80
+    ],
+    "mae_all_pixels": 4.062208496732026,
+    "mae_visible_ink": 2.4747467159751917,
+    "fitted_global_opacity": 0.9888219120630771
+  },
+  {
+    "frame": 1033,
+    "watermark": 2,
+    "candidate_xywh": [
+      1110,
+      620,
+      150,
+      80
+    ],
+    "mae_all_pixels": 2.565837908496732,
+    "mae_visible_ink": 2.4815983363042187,
+    "fitted_global_opacity": 0.9928971116538204
+  }
+]

@@ -1,0 +1,11 @@
+Reference	DOI	Publication source	Check
+Garfinkel et al. (2023)	10.6028/NIST.SP.800-188	https://csrc.nist.gov/pubs/sp/800/188/final	Verified against NIST. Added Dajani’s middle initial from the official citation.
+Guo et al. (2023)	10.1016/j.heliyon.2023.e14558	https://pmc.ncbi.nlm.nih.gov/articles/PMC10070385/	Verified. The text distinguishes the CLAHE clipping mechanism from observed noise amplification.
+Li et al. (2022)	10.1109/TPAMI.2021.3126387	https://pubmed.ncbi.nlm.nih.gov/34752382/	Verified against the indexed final journal issue.
+Min et al. (2024)	10.1007/s11432-024-4133-3	https://link.springer.com/article/10.1007/s11432-024-4133-3	Verified against Springer.
+Niedermayer et al. (2021)	10.17487/RFC9043	https://www.rfc-editor.org/info/rfc9043/	Verified against the RFC Editor.
+Pfitzmann et al. (2022)	10.1145/3534678.3539043	https://research.ibm.com/publications/doclaynet-a-large-human-annotated-dataset-for-document-layout-segmentation	Verified IBM title and authors, and checked the KDD publication DOI.
+Singh et al. (2023)	10.1007/s11042-023-15129-y	https://link.springer.com/article/10.1007/s11042-023-15129-y	Verified. Added the journal issue number.
+Smock et al. (2022)	10.1109/CVPR52688.2022.00459	https://openaccess.thecvf.com/content/CVPR2022/papers/Smock_PubTables-1M_Towards_Comprehensive_Table_Extraction_From_Unstructured_Documents_CVPR_2022_paper.pdf	Verified the CVF proceedings paper and the IEEE DOI record.
+Wan et al. (2022)	10.1016/j.neucom.2022.02.083	https://www.sciencedirect.com/science/article/pii/S0925231222002533	Verified that the current report already used the publisher DOI.
+Wu et al. (2023)	10.1007/s11633-023-1423-y	https://link.springer.com/article/10.1007/s11633-023-1423-y	Verified against Springer.

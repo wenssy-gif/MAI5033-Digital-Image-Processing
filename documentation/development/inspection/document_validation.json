@@ -1,0 +1,19 @@
+{
+  "project_inspection.md": {
+    "words": 3438,
+    "bytes": 24318,
+    "missing_relative_links": []
+  },
+  "implementation_plan.md": {
+    "words": 5244,
+    "bytes": 38351,
+    "missing_relative_links": []
+  },
+  "checks": {
+    "originals_unchanged": 22,
+    "source_output_report_dirs_empty": true,
+    "python_syntax": "passed",
+    "json_parse": "passed",
+    "rubric_criteria": 14
+  }
+}

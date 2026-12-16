@@ -1,0 +1,787 @@
+{
+    "pages_evaluated": 8,
+    "reference_paragraphs": 54,
+    "baseline": {
+        "true_positives": 10,
+        "false_positives": 7,
+        "false_negatives": 44,
+        "precision": 0.5882,
+        "recall": 0.1852,
+        "f1": 0.2817,
+        "mean_matched_iou": 0.9666
+    },
+    "improved": {
+        "true_positives": 54,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "mean_matched_iou": 0.9453
+    },
+    "correctly_ordered_pages": 8,
+    "exact_reading_order_accuracy": 1.0,
+    "iou_threshold": 0.5,
+    "layout_results": {
+        "1_column": {
+            "pages_evaluated": 2,
+            "reference_paragraphs": 10,
+            "baseline": {
+                "true_positives": 10,
+                "false_positives": 1,
+                "false_negatives": 0,
+                "precision": 0.9091,
+                "recall": 1.0,
+                "f1": 0.9524,
+                "mean_matched_iou": 0.9666
+            },
+            "improved": {
+                "true_positives": 10,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9669
+            },
+            "correctly_ordered_pages": 2,
+            "exact_reading_order_accuracy": 1.0
+        },
+        "2_column": {
+            "pages_evaluated": 4,
+            "reference_paragraphs": 28,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 4,
+                "false_negatives": 28,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 28,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9242
+            },
+            "correctly_ordered_pages": 4,
+            "exact_reading_order_accuracy": 1.0
+        },
+        "3_column": {
+            "pages_evaluated": 2,
+            "reference_paragraphs": 16,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 2,
+                "false_negatives": 16,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 16,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9687
+            },
+            "correctly_ordered_pages": 2,
+            "exact_reading_order_accuracy": 1.0
+        }
+    },
+    "reference_source_results": {
+        "AI-assisted": {
+            "pages_evaluated": 7,
+            "reference_paragraphs": 47,
+            "baseline": {
+                "true_positives": 10,
+                "false_positives": 6,
+                "false_negatives": 37,
+                "precision": 0.625,
+                "recall": 0.2128,
+                "f1": 0.3175,
+                "mean_matched_iou": 0.9666
+            },
+            "improved": {
+                "true_positives": 47,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.967
+            },
+            "correctly_ordered_pages": 7,
+            "exact_reading_order_accuracy": 1.0
+        },
+        "lecturer": {
+            "pages_evaluated": 1,
+            "reference_paragraphs": 7,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 1,
+                "false_negatives": 7,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 7,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.7996
+            },
+            "correctly_ordered_pages": 1,
+            "exact_reading_order_accuracy": 1.0
+        }
+    },
+    "page_results": [
+        {
+            "page": "001.png",
+            "reference_source": "AI-assisted",
+            "reference_columns": 1,
+            "reference_paragraphs": 6,
+            "predicted_paragraphs": 6,
+            "baseline": {
+                "true_positives": 6,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9668
+            },
+            "improved": {
+                "true_positives": 6,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9672
+            },
+            "reference_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "matched_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "exact_reading_order": true,
+            "matched_paragraphs": [
+                {
+                    "prediction": 1,
+                    "reference": 1,
+                    "iou": 0.9764
+                },
+                {
+                    "prediction": 2,
+                    "reference": 2,
+                    "iou": 0.9784
+                },
+                {
+                    "prediction": 3,
+                    "reference": 3,
+                    "iou": 0.9607
+                },
+                {
+                    "prediction": 4,
+                    "reference": 4,
+                    "iou": 0.9697
+                },
+                {
+                    "prediction": 5,
+                    "reference": 5,
+                    "iou": 0.9568
+                },
+                {
+                    "prediction": 6,
+                    "reference": 6,
+                    "iou": 0.9614
+                }
+            ]
+        },
+        {
+            "page": "002.png",
+            "reference_source": "AI-assisted",
+            "reference_columns": 3,
+            "reference_paragraphs": 8,
+            "predicted_paragraphs": 8,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 1,
+                "false_negatives": 8,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 8,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9686
+            },
+            "reference_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "matched_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "exact_reading_order": true,
+            "matched_paragraphs": [
+                {
+                    "prediction": 1,
+                    "reference": 1,
+                    "iou": 0.9764
+                },
+                {
+                    "prediction": 2,
+                    "reference": 2,
+                    "iou": 0.9567
+                },
+                {
+                    "prediction": 3,
+                    "reference": 3,
+                    "iou": 0.9722
+                },
+                {
+                    "prediction": 4,
+                    "reference": 4,
+                    "iou": 0.9722
+                },
+                {
+                    "prediction": 5,
+                    "reference": 5,
+                    "iou": 0.9588
+                },
+                {
+                    "prediction": 6,
+                    "reference": 6,
+                    "iou": 0.9706
+                },
+                {
+                    "prediction": 7,
+                    "reference": 7,
+                    "iou": 0.9736
+                },
+                {
+                    "prediction": 8,
+                    "reference": 8,
+                    "iou": 0.9681
+                }
+            ]
+        },
+        {
+            "page": "003.png",
+            "reference_source": "AI-assisted",
+            "reference_columns": 2,
+            "reference_paragraphs": 7,
+            "predicted_paragraphs": 7,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 1,
+                "false_negatives": 7,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 7,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9688
+            },
+            "reference_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "matched_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "exact_reading_order": true,
+            "matched_paragraphs": [
+                {
+                    "prediction": 1,
+                    "reference": 1,
+                    "iou": 0.9816
+                },
+                {
+                    "prediction": 2,
+                    "reference": 2,
+                    "iou": 0.9735
+                },
+                {
+                    "prediction": 3,
+                    "reference": 3,
+                    "iou": 0.9598
+                },
+                {
+                    "prediction": 4,
+                    "reference": 4,
+                    "iou": 0.9337
+                },
+                {
+                    "prediction": 5,
+                    "reference": 5,
+                    "iou": 0.9784
+                },
+                {
+                    "prediction": 6,
+                    "reference": 6,
+                    "iou": 0.98
+                },
+                {
+                    "prediction": 7,
+                    "reference": 7,
+                    "iou": 0.9746
+                }
+            ]
+        },
+        {
+            "page": "004.png",
+            "reference_source": "AI-assisted",
+            "reference_columns": 2,
+            "reference_paragraphs": 7,
+            "predicted_paragraphs": 7,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 1,
+                "false_negatives": 7,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 7,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9677
+            },
+            "reference_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "matched_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "exact_reading_order": true,
+            "matched_paragraphs": [
+                {
+                    "prediction": 1,
+                    "reference": 1,
+                    "iou": 0.9793
+                },
+                {
+                    "prediction": 2,
+                    "reference": 2,
+                    "iou": 0.9786
+                },
+                {
+                    "prediction": 3,
+                    "reference": 3,
+                    "iou": 0.9568
+                },
+                {
+                    "prediction": 4,
+                    "reference": 4,
+                    "iou": 0.9399
+                },
+                {
+                    "prediction": 5,
+                    "reference": 5,
+                    "iou": 0.9741
+                },
+                {
+                    "prediction": 6,
+                    "reference": 6,
+                    "iou": 0.9722
+                },
+                {
+                    "prediction": 7,
+                    "reference": 7,
+                    "iou": 0.9726
+                }
+            ]
+        },
+        {
+            "page": "005.png",
+            "reference_source": "AI-assisted",
+            "reference_columns": 1,
+            "reference_paragraphs": 4,
+            "predicted_paragraphs": 4,
+            "baseline": {
+                "true_positives": 4,
+                "false_positives": 1,
+                "false_negatives": 0,
+                "precision": 0.8,
+                "recall": 1.0,
+                "f1": 0.8889,
+                "mean_matched_iou": 0.9663
+            },
+            "improved": {
+                "true_positives": 4,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9663
+            },
+            "reference_order": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "matched_order": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "exact_reading_order": true,
+            "matched_paragraphs": [
+                {
+                    "prediction": 1,
+                    "reference": 1,
+                    "iou": 0.974
+                },
+                {
+                    "prediction": 2,
+                    "reference": 2,
+                    "iou": 0.9665
+                },
+                {
+                    "prediction": 3,
+                    "reference": 3,
+                    "iou": 0.9549
+                },
+                {
+                    "prediction": 4,
+                    "reference": 4,
+                    "iou": 0.97
+                }
+            ]
+        },
+        {
+            "page": "006.png",
+            "reference_source": "AI-assisted",
+            "reference_columns": 3,
+            "reference_paragraphs": 8,
+            "predicted_paragraphs": 8,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 1,
+                "false_negatives": 8,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 8,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9688
+            },
+            "reference_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "matched_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "exact_reading_order": true,
+            "matched_paragraphs": [
+                {
+                    "prediction": 1,
+                    "reference": 1,
+                    "iou": 0.9782
+                },
+                {
+                    "prediction": 2,
+                    "reference": 2,
+                    "iou": 0.9585
+                },
+                {
+                    "prediction": 3,
+                    "reference": 3,
+                    "iou": 0.971
+                },
+                {
+                    "prediction": 4,
+                    "reference": 4,
+                    "iou": 0.9724
+                },
+                {
+                    "prediction": 5,
+                    "reference": 5,
+                    "iou": 0.9606
+                },
+                {
+                    "prediction": 6,
+                    "reference": 6,
+                    "iou": 0.9713
+                },
+                {
+                    "prediction": 7,
+                    "reference": 7,
+                    "iou": 0.9709
+                },
+                {
+                    "prediction": 8,
+                    "reference": 8,
+                    "iou": 0.9676
+                }
+            ]
+        },
+        {
+            "page": "007.png",
+            "reference_source": "AI-assisted",
+            "reference_columns": 2,
+            "reference_paragraphs": 7,
+            "predicted_paragraphs": 7,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 1,
+                "false_negatives": 7,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 7,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.9607
+            },
+            "reference_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "matched_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "exact_reading_order": true,
+            "matched_paragraphs": [
+                {
+                    "prediction": 1,
+                    "reference": 1,
+                    "iou": 0.9791
+                },
+                {
+                    "prediction": 2,
+                    "reference": 2,
+                    "iou": 0.9766
+                },
+                {
+                    "prediction": 3,
+                    "reference": 3,
+                    "iou": 0.9666
+                },
+                {
+                    "prediction": 4,
+                    "reference": 4,
+                    "iou": 0.8952
+                },
+                {
+                    "prediction": 5,
+                    "reference": 5,
+                    "iou": 0.9741
+                },
+                {
+                    "prediction": 6,
+                    "reference": 6,
+                    "iou": 0.9774
+                },
+                {
+                    "prediction": 7,
+                    "reference": 7,
+                    "iou": 0.9558
+                }
+            ]
+        },
+        {
+            "page": "008.png",
+            "reference_source": "lecturer",
+            "reference_columns": 2,
+            "reference_paragraphs": 7,
+            "predicted_paragraphs": 7,
+            "baseline": {
+                "true_positives": 0,
+                "false_positives": 1,
+                "false_negatives": 7,
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0,
+                "mean_matched_iou": null
+            },
+            "improved": {
+                "true_positives": 7,
+                "false_positives": 0,
+                "false_negatives": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "mean_matched_iou": 0.7996
+            },
+            "reference_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "matched_order": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "exact_reading_order": true,
+            "matched_paragraphs": [
+                {
+                    "prediction": 1,
+                    "reference": 1,
+                    "iou": 0.8742
+                },
+                {
+                    "prediction": 2,
+                    "reference": 2,
+                    "iou": 0.8444
+                },
+                {
+                    "prediction": 3,
+                    "reference": 3,
+                    "iou": 0.7964
+                },
+                {
+                    "prediction": 4,
+                    "reference": 4,
+                    "iou": 0.5998
+                },
+                {
+                    "prediction": 5,
+                    "reference": 5,
+                    "iou": 0.8398
+                },
+                {
+                    "prediction": 6,
+                    "reference": 6,
+                    "iou": 0.8133
+                },
+                {
+                    "prediction": 7,
+                    "reference": 7,
+                    "iou": 0.8294
+                }
+            ]
+        }
+    ],
+    "annotation_method": "AI-assisted visual annotation of original document images, without using predicted paragraph coordinates. Human verification required.",
+    "limitations": "Pages 001-007 use AI-assisted annotations requiring human verification. Page 008 uses lecturer-provided references. Padding conventions differ. All eight pages were available during development; this is not external validation. Detection and reading order refer to spatial paragraph regions, not semantic paragraphs. Matching uses greedy one-to-one IoU at 0.50. Mean IoU covers matched regions only."
+}

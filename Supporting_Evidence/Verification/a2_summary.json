@@ -1,0 +1,42 @@
+{
+    "input_sha256": "09fbf97a3b7cd131f09befb39c70b019eae5990c125e11240b25569518f018b6",
+    "reviewed_source_matched": true,
+    "confidence_threshold": 0.45,
+    "nms_threshold": 0.3,
+    "top_k": 5000,
+    "blur_method": "feathered_rectangle",
+    "padding": 0.2,
+    "feathering": 0.2,
+    "gaussian_scale": 0.5,
+    "temporal_interpolation": false,
+    "frames_processed": 1034,
+    "automatic_face_regions": 4072,
+    "review_assisted_regions": 9,
+    "corrected_frames": [
+        303,
+        929,
+        930,
+        931,
+        932,
+        995,
+        996,
+        997,
+        998
+    ],
+    "zero_automatic_detection_frames": 39,
+    "detection_seconds": 11.1366,
+    "blur_seconds": 14.1968,
+    "processing_seconds_including_initialisation_and_encoding": 56.2692,
+    "elapsed_seconds_including_verification_and_csv": 62.7719,
+    "end_to_end_fps": 16.47,
+    "video_verification": {
+        "expected_frames": 1034,
+        "decoded_frames": 1034,
+        "output_fps": 30.0,
+        "shape_errors": 0,
+        "passed": true
+    },
+    "output": "outputs/task_a/a2/consolidated/street_a2_consolidated.avi",
+    "human_privacy_review_required": true,
+    "limitations": "Fresh automatic detections are not unique individuals. Review corrections are specific to the fingerprint-matched input. Geometric mask coverage does not establish anonymity. Audio is not preserved."
+}

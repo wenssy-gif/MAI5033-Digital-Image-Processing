@@ -1,0 +1,84 @@
+[
+  {
+    "file": "endscreen.mp4",
+    "tracks": [
+      {
+        "handler": "vide",
+        "timescale": 30,
+        "duration_ticks": 599,
+        "duration_seconds": 19.966666666666665,
+        "sample_entry": "avc1",
+        "sample_count_from_stts": 599,
+        "unique_sample_deltas": [
+          1
+        ]
+      },
+      {
+        "handler": "soun",
+        "timescale": 48000,
+        "duration_ticks": 958464,
+        "duration_seconds": 19.968,
+        "sample_entry": "mp4a",
+        "sample_count_from_stts": 936,
+        "unique_sample_deltas": [
+          1024
+        ]
+      }
+    ]
+  },
+  {
+    "file": "street.mp4",
+    "tracks": [
+      {
+        "handler": "vide",
+        "timescale": 90000,
+        "duration_ticks": 3102000,
+        "duration_seconds": 34.46666666666667,
+        "sample_entry": "avc1",
+        "sample_count_from_stts": 1034,
+        "unique_sample_deltas": [
+          3000
+        ]
+      }
+    ]
+  },
+  {
+    "file": "talking.mp4",
+    "tracks": [
+      {
+        "handler": "vide",
+        "timescale": 90000,
+        "duration_ticks": 1395000,
+        "duration_seconds": 15.5,
+        "sample_entry": "avc1",
+        "sample_count_from_stts": 465,
+        "unique_sample_deltas": [
+          3000
+        ]
+      },
+      {
+        "handler": "soun",
+        "timescale": 48000,
+        "duration_ticks": 745472,
+        "duration_seconds": 15.530666666666667,
+        "sample_entry": "mp4a",
+        "sample_count_from_stts": 729,
+        "unique_sample_deltas": [
+          1024
+        ]
+      }
+    ]
+  },
+  {
+    "file": "part_a_sample.avi",
+    "streams": [
+      {
+        "type": "vids",
+        "handler": "XVID",
+        "scale": 1,
+        "rate": 30,
+        "length": 1633
+      }
+    ]
+  }
+]

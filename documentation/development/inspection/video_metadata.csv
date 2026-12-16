@@ -1,0 +1,5 @@
+path,width,height,fps,reported_frames,decoded_frames,nominal_duration_seconds,fourcc,backend,frame_count_matches,shape_errors,decode_seconds
+Task_A:/endscreen.mp4,1280,720,30.0,599,599,19.966666666666665,h264,FFMPEG,True,0,0.3049124590033898
+Task_A:/part_a_sample.avi,1280,720,30.0,1633,1633,54.43333333333333,FMP4,FFMPEG,True,0,0.7776688749872847
+Task_A:/street.mp4,1280,720,30.0,1034,1034,34.46666666666667,h264,FFMPEG,True,0,0.7319743749976624
+Task_A:/talking.mp4,1280,720,30.0,465,465,15.5,h264,FFMPEG,True,0,0.36336062499321997

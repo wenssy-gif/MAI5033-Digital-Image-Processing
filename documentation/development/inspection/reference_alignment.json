@@ -1,0 +1,283 @@
+{
+  "talking_overlay_candidate_xywh": [
+    10,
+    10,
+    250,
+    180
+  ],
+  "talking": [
+    {
+      "sample_frame": 0,
+      "best_talking_frame": 0,
+      "best_mae": 4.8561110496521,
+      "modulo465_mae": 4.8561110496521,
+      "hold_last_mae": 4.8561110496521
+    },
+    {
+      "sample_frame": 1,
+      "best_talking_frame": 1,
+      "best_mae": 4.201620578765869,
+      "modulo465_mae": 4.201620578765869,
+      "hold_last_mae": 4.201620578765869
+    },
+    {
+      "sample_frame": 29,
+      "best_talking_frame": 28,
+      "best_mae": 3.9678704738616943,
+      "modulo465_mae": 4.0015740394592285,
+      "hold_last_mae": 4.0015740394592285
+    },
+    {
+      "sample_frame": 100,
+      "best_talking_frame": 100,
+      "best_mae": 3.8260185718536377,
+      "modulo465_mae": 3.8260185718536377,
+      "hold_last_mae": 3.8260185718536377
+    },
+    {
+      "sample_frame": 163,
+      "best_talking_frame": 163,
+      "best_mae": 3.8689815998077393,
+      "modulo465_mae": 3.8689815998077393,
+      "hold_last_mae": 3.8689815998077393
+    },
+    {
+      "sample_frame": 408,
+      "best_talking_frame": 408,
+      "best_mae": 4.12967586517334,
+      "modulo465_mae": 4.12967586517334,
+      "hold_last_mae": 4.12967586517334
+    },
+    {
+      "sample_frame": 463,
+      "best_talking_frame": 461,
+      "best_mae": 3.8052778244018555,
+      "modulo465_mae": 3.875,
+      "hold_last_mae": 3.875
+    },
+    {
+      "sample_frame": 464,
+      "best_talking_frame": 461,
+      "best_mae": 3.819999933242798,
+      "modulo465_mae": 3.8270370960235596,
+      "hold_last_mae": 3.8270370960235596
+    },
+    {
+      "sample_frame": 465,
+      "best_talking_frame": 0,
+      "best_mae": 4.069953918457031,
+      "modulo465_mae": 4.069953918457031,
+      "hold_last_mae": 33.52935028076172
+    },
+    {
+      "sample_frame": 466,
+      "best_talking_frame": 1,
+      "best_mae": 3.9796295166015625,
+      "modulo465_mae": 3.9796295166015625,
+      "hold_last_mae": 33.400325775146484
+    },
+    {
+      "sample_frame": 500,
+      "best_talking_frame": 34,
+      "best_mae": 3.9716203212738037,
+      "modulo465_mae": 3.995879650115967,
+      "hold_last_mae": 30.943286895751953
+    },
+    {
+      "sample_frame": 700,
+      "best_talking_frame": 235,
+      "best_mae": 3.976064920425415,
+      "modulo465_mae": 3.976064920425415,
+      "hold_last_mae": 33.85768508911133
+    },
+    {
+      "sample_frame": 815,
+      "best_talking_frame": 350,
+      "best_mae": 4.206110954284668,
+      "modulo465_mae": 4.206110954284668,
+      "hold_last_mae": 28.83245277404785
+    },
+    {
+      "sample_frame": 816,
+      "best_talking_frame": 351,
+      "best_mae": 4.065046310424805,
+      "modulo465_mae": 4.065046310424805,
+      "hold_last_mae": 28.829259872436523
+    },
+    {
+      "sample_frame": 929,
+      "best_talking_frame": 461,
+      "best_mae": 3.8528239727020264,
+      "modulo465_mae": 3.8559722900390625,
+      "hold_last_mae": 3.8559722900390625
+    },
+    {
+      "sample_frame": 930,
+      "best_talking_frame": 0,
+      "best_mae": 3.9861574172973633,
+      "modulo465_mae": 3.9861574172973633,
+      "hold_last_mae": 33.5859260559082
+    },
+    {
+      "sample_frame": 931,
+      "best_talking_frame": 1,
+      "best_mae": 4.1166205406188965,
+      "modulo465_mae": 4.1166205406188965,
+      "hold_last_mae": 33.4140739440918
+    },
+    {
+      "sample_frame": 1000,
+      "best_talking_frame": 70,
+      "best_mae": 3.7944908142089844,
+      "modulo465_mae": 3.7944908142089844,
+      "hold_last_mae": 32.04574203491211
+    },
+    {
+      "sample_frame": 1033,
+      "best_talking_frame": 103,
+      "best_mae": 4.0040740966796875,
+      "modulo465_mae": 4.0040740966796875,
+      "hold_last_mae": 34.08713150024414
+    }
+  ],
+  "end": [
+    {
+      "sample_frame": 1034,
+      "end_frame": 0,
+      "mae": 2.032489776611328
+    },
+    {
+      "sample_frame": 1035,
+      "end_frame": 1,
+      "mae": 2.0363404750823975
+    },
+    {
+      "sample_frame": 1064,
+      "end_frame": 30,
+      "mae": 2.0909643173217773
+    },
+    {
+      "sample_frame": 1094,
+      "end_frame": 60,
+      "mae": 2.1417672634124756
+    },
+    {
+      "sample_frame": 1224,
+      "end_frame": 190,
+      "mae": 2.008883476257324
+    },
+    {
+      "sample_frame": 1632,
+      "end_frame": 598,
+      "mae": 1.9157063961029053
+    }
+  ],
+  "watermarks": [
+    {
+      "name": "watermark1.png",
+      "visible_alpha_bbox_xyxy": [
+        25,
+        31,
+        650,
+        350
+      ],
+      "transparent_fraction": 0.8135775775775775
+    },
+    {
+      "name": "watermark2.png",
+      "visible_alpha_bbox_xyxy": [
+        444,
+        39,
+        612,
+        87
+      ],
+      "transparent_fraction": 0.9798718718718719
+    }
+  ],
+  "paragraph_reference_matches": [
+    {
+      "reference": 1,
+      "best_bbox_xyxy": [
+        106,
+        178,
+        812,
+        1017
+      ],
+      "normalised_sqdiff": 0.0,
+      "mae": 0.0,
+      "equal_pixels_fraction": 1.0
+    },
+    {
+      "reference": 2,
+      "best_bbox_xyxy": [
+        106,
+        1014,
+        812,
+        1623
+      ],
+      "normalised_sqdiff": 2.8696661047433736e-07,
+      "mae": 0.0,
+      "equal_pixels_fraction": 1.0
+    },
+    {
+      "reference": 3,
+      "best_bbox_xyxy": [
+        110,
+        1620,
+        812,
+        1999
+      ],
+      "normalised_sqdiff": 0.0,
+      "mae": 0.0,
+      "equal_pixels_fraction": 1.0
+    },
+    {
+      "reference": 4,
+      "best_bbox_xyxy": [
+        842,
+        178,
+        1543,
+        310
+      ],
+      "normalised_sqdiff": 2.3607208277098835e-07,
+      "mae": 0.0,
+      "equal_pixels_fraction": 1.0
+    },
+    {
+      "reference": 5,
+      "best_bbox_xyxy": [
+        842,
+        299,
+        1548,
+        875
+      ],
+      "normalised_sqdiff": 0.0,
+      "mae": 0.0,
+      "equal_pixels_fraction": 1.0
+    },
+    {
+      "reference": 6,
+      "best_bbox_xyxy": [
+        842,
+        1070,
+        1550,
+        1527
+      ],
+      "normalised_sqdiff": 9.521530586198423e-08,
+      "mae": 0.0,
+      "equal_pixels_fraction": 1.0
+    },
+    {
+      "reference": 7,
+      "best_bbox_xyxy": [
+        842,
+        1517,
+        1548,
+        2047
+      ],
+      "normalised_sqdiff": 0.0,
+      "mae": 0.0,
+      "equal_pixels_fraction": 1.0
+    }
+  ]
+}

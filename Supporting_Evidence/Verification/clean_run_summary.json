@@ -1,0 +1,65 @@
+{
+    "task_a_execution_seconds": 147.0258,
+    "task_b_execution_seconds": 1.7455,
+    "total_execution_seconds": 148.7713,
+    "completed_stages": 7,
+    "compatibility": {
+        "python": "3.14.6",
+        "opencv": "5.0.0",
+        "numpy": "2.5.3",
+        "codecs": {
+            "FFV1": {
+                "backend": "FFMPEG",
+                "frames_verified": 3,
+                "pixel_identical_frames": 3
+            },
+            "avc1": {
+                "backend": "FFMPEG",
+                "frames_verified": 3,
+                "pixel_identical_frames": 0
+            }
+        },
+        "yunet_initialisation": "passed"
+    },
+    "stages": [
+        {
+            "stage": "A1 - Day/Night and Enhancement",
+            "status": "completed",
+            "execution_seconds": 1.2816
+        },
+        {
+            "stage": "A2 - Face Privacy Protection",
+            "status": "completed",
+            "execution_seconds": 62.8989
+        },
+        {
+            "stage": "A3 - Presenter Overlay",
+            "status": "completed",
+            "execution_seconds": 35.5864
+        },
+        {
+            "stage": "A4 - Watermark Integration",
+            "status": "completed",
+            "execution_seconds": 36.1793
+        },
+        {
+            "stage": "A5 - End-Screen Integration",
+            "status": "completed",
+            "execution_seconds": 11.0791
+        },
+        {
+            "stage": "B1 - Paragraph Extraction",
+            "status": "completed",
+            "execution_seconds": 0.8672
+        },
+        {
+            "stage": "B2 - Performance Evaluation",
+            "status": "completed",
+            "execution_seconds": 0.8781
+        }
+    ],
+    "timing_scope": "Includes subprocess startup, fresh processing, encoding, verification and evidence generation.",
+    "final_video": "outputs/task_a/a5/task_a_final.mp4",
+    "paragraph_outputs": "outputs/task_b/extraction",
+    "status": "completed"
+}

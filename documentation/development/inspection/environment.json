@@ -1,0 +1,36 @@
+{
+  "python": "3.14.6",
+  "python_full": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:30:20) [Clang 20.1.8 ]",
+  "executable": "/opt/anaconda3/bin/python",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "opencv": "5.0.0",
+  "numpy": "2.5.3",
+  "matplotlib": "3.11.2",
+  "matplotlib_backend": "Agg",
+  "numpy_arithmetic": "passed",
+  "opencv_roundtrip": "passed",
+  "matplotlib_render": "passed",
+  "writer_smoke_tests": [
+    {
+      "codec": "MJPG",
+      "extension": "avi",
+      "opened": true,
+      "decoded_frames": 12,
+      "expected": 12
+    },
+    {
+      "codec": "mp4v",
+      "extension": "mp4",
+      "opened": true,
+      "decoded_frames": 12,
+      "expected": 12
+    }
+  ],
+  "cascade_path": "/opt/anaconda3/lib/python3.14/site-packages/cv2/data/haarcascade_frontalface_default.xml",
+  "cascade_api_present": false,
+  "cascade_file_exists": false,
+  "cascade_loaded": false,
+  "cascade_blank_detections": null,
+  "cascade_sha256": null,
+  "local_xml_files": []
+}

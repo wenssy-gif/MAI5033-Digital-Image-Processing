@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "threshold": 70,
+    "ambiguity_margin": 0.08,
+    "minimum_agreement": 0.7,
+    "dark_percentage_boundary": 55,
+    "median_ratio": 0.9,
+    "p90_ratio": 1.8,
+    "analysis_width": 640,
+    "sample_interval_seconds": 1.0
+  },
+  "baseline_threshold": 75,
+  "enhancement": {
+    "method": "gamma",
+    "parameter": 0.6,
+    "tile_grid": [
+      8,
+      8
+    ]
+  },
+  "selection_source": "calibration temporal blocks only; synthetic exposure recovery objective",
+  "limitations": "No real night validation; ambiguous clips pass through unchanged and require review"
+}

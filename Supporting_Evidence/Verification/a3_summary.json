@@ -1,0 +1,38 @@
+{
+    "frames_processed": 1034,
+    "resolution": [
+        1280,
+        720
+    ],
+    "fps": 30.0,
+    "duration_seconds": 34.4667,
+    "overlay_position": [
+        10,
+        10
+    ],
+    "overlay_size": [
+        256,
+        144
+    ],
+    "original_aspect_ratio": 1.7777777777777777,
+    "overlay_aspect_ratio": 1.7777777777777777,
+    "presenter_frames": 465,
+    "presenter_fps": 30.0,
+    "loop_start_frames": [
+        0,
+        465,
+        930
+    ],
+    "outside_roi_checks": 12,
+    "outside_roi_unchanged": true,
+    "processing_seconds": 35.3983,
+    "video_verification": {
+        "expected_frames": 1034,
+        "decoded_frames": 1034,
+        "output_fps": 30.0,
+        "shape_errors": 0,
+        "passed": true
+    },
+    "audio_preserved": false,
+    "output": "outputs/task_a/a3/street_a3.avi"
+}
